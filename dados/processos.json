@@ -1,5 +1,5 @@
 {
-  "data_ref": "2026-11-26",
+  "data_ref": "2026-11-27",
   "issues": {
     "INC-0021": {
       "numero": 39,
@@ -18,9 +18,9 @@
       "titulo": "INC-0021 · Tesouro Direto (CSV): o conector falhou de verdade nesta extração",
       "url": "https://github.com/GloedenJoao/profissional/issues/39",
       "rotulos": [
+        "simulacao",
         "area:extracao",
-        "sev:alta",
-        "simulacao"
+        "sev:alta"
       ],
       "criada_em": "2026-11-27T19:54:03Z"
     },
@@ -29,19 +29,19 @@
       "titulo": "INC-0022 · B3 · COTAHIST: a fonte saiu do ar",
       "url": "https://github.com/GloedenJoao/profissional/issues/40",
       "rotulos": [
+        "simulacao",
         "area:extracao",
-        "sev:media",
-        "simulacao"
+        "sev:media"
       ],
       "criada_em": "2026-11-27T19:54:04Z"
     }
   ],
   "detalhes": {
-    "INC-0021": "dia 0, ação `corrigir_conector`",
-    "INC-0022": "dia 0, ação `fonte_alternativa`"
+    "INC-0021": "dia 1, ação `corrigir_conector`",
+    "INC-0022": "dia 1, ação `aguardar`"
   },
   "log": [
-    "aberta #39 INC-0021",
-    "aberta #40 INC-0022"
+    "comentada #39 INC-0021",
+    "comentada #40 INC-0022"
   ]
 }
