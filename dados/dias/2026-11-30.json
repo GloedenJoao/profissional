@@ -1,0 +1,192 @@
+{
+  "data": "2026-11-30",
+  "decisao": {
+    "existe": true,
+    "autor": "times",
+    "intervencao": false
+  },
+  "decisoes": {
+    "extracao": {
+      "INC-0021": "corrigir_conector",
+      "INC-0022": "aguardar"
+    },
+    "dashboards": {},
+    "executivos": {
+      "alocacao": {
+        "caixa": 0.2,
+        "prefixado": 0.15,
+        "inflacao": 0.25,
+        "dolar": 0.15,
+        "bolsa": 0.25
+      },
+      "justificativa": "Decidido: Ações (BOVA11) +5 p.p. (tendência de +5,7% em 20 pregões). Caixa fica em 20%."
+    }
+  },
+  "ata": [
+    {
+      "hora": "08:00",
+      "area": "extracao",
+      "quem": "Bia",
+      "papel": "líder de Extração",
+      "texto": "Bom dia. Temos 2 incidente(s) aberto(s) e 3 pessoa(s) na equipe. Vamos priorizar.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:02",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0021 · Tesouro Direto (CSV) (aberto ontem): seguimos com `corrigir_conector`.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:04",
+      "area": "extracao",
+      "quem": "Bia",
+      "papel": "líder de Extração",
+      "texto": "INC-0022 · B3 · COTAHIST (aberto ontem): seguimos com `aguardar`.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:40",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0021 resolvido: Tesouro Direto (CSV) voltou após 2 dia(s) (corrigir_conector)",
+      "tipo": "evento"
+    },
+    {
+      "hora": "08:42",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0022 resolvido: B3 · COTAHIST voltou após 2 dia(s) (aguardar)",
+      "tipo": "evento"
+    },
+    {
+      "hora": "09:00",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Todos os números chegaram em dia. Credibilidade dos painéis em 90%. Publicando.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:00",
+      "area": "executivos",
+      "quem": "Helena",
+      "papel": "CEO",
+      "texto": "Bom dia. Fundo +1,94% contra o CDI em 21 dias, caixa da gestora R$ 2.060.226, credibilidade dos painéis 90%.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:02",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "No painel de hoje: Dólar PTAX 5,55 (+0,13%); BOVA11 175,97 (+1,13%); Tesouro Prefixado 13,72 (-7,86%); Tesouro IPCA+ 7,44 (-5,46%).",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:04",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Comitê de investimentos (reunião semanal).",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:06",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Tesouro IPCA+ pagando 7,44% acima da inflação.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:08",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Selic em 13,75% e Focus para o fim do ano em 13,75%: Selic estável no horizonte.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:10",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Bolsa (BOVA11) +5,7% em 20 pregões.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:12",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Decidido: Ações (BOVA11) +5 p.p. (tendência de +5,7% em 20 pregões). Caixa fica em 20%.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "17:30",
+      "area": "fundo",
+      "quem": "Administrador",
+      "papel": "fechamento do fundo",
+      "texto": "Rebalanceamento: giro R$ 17,6 mi, custo R$ 8.817",
+      "tipo": "evento"
+    },
+    {
+      "hora": "18:00",
+      "area": "fundo",
+      "quem": "Administrador",
+      "papel": "fechamento do fundo",
+      "texto": "Fechamento: cota 1,058325 (+1,48% no dia), PL R$ 328,8 mi, fluxo de cotistas R$ 860 mil. Caixa da gestora R$ 2,06 mi.",
+      "tipo": "fechamento"
+    }
+  ],
+  "eventos": [
+    {
+      "area": "extracao",
+      "tipo": "resolvido",
+      "texto": "INC-0021 resolvido: Tesouro Direto (CSV) voltou após 2 dia(s) (corrigir_conector)",
+      "chave": "INC-0021"
+    },
+    {
+      "area": "extracao",
+      "tipo": "resolvido",
+      "texto": "INC-0022 resolvido: B3 · COTAHIST voltou após 2 dia(s) (aguardar)",
+      "chave": "INC-0022"
+    },
+    {
+      "area": "fundo",
+      "tipo": "info",
+      "texto": "Rebalanceamento: giro R$ 17,6 mi, custo R$ 8.817",
+      "chave": null
+    }
+  ],
+  "incidentes_do_dia": [],
+  "alertas_abertos": [],
+  "alertas_fechados": [
+    "INC-0021",
+    "INC-0022"
+  ],
+  "resumo": {
+    "cota": 1.05832469,
+    "pl": 328810979.3,
+    "bench": 1.0363624,
+    "retorno_dia": 0.014841,
+    "fluxo": 860082.71,
+    "pesos": {
+      "caixa": 0.2,
+      "prefixado": 0.15,
+      "inflacao": 0.25,
+      "dolar": 0.15,
+      "bolsa": 0.25
+    },
+    "divida_tecnica": 19.5,
+    "incidentes_abertos": 0,
+    "credibilidade": 0.905,
+    "confianca_media": 1.0,
+    "caixa_gestora": 2061540.71
+  }
+}

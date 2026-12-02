@@ -1,28 +1,39 @@
 {
-  "data_ref": "2026-11-27",
+  "data_ref": "2026-12-01",
   "issues": {
-    "INC-0021": {
-      "numero": 39,
-      "url": "https://github.com/GloedenJoao/profissional/issues/39",
+    "INC-0023": {
+      "numero": 41,
+      "url": "https://github.com/GloedenJoao/profissional/issues/41",
       "estado": "open"
     },
-    "INC-0022": {
-      "numero": 40,
-      "url": "https://github.com/GloedenJoao/profissional/issues/40",
+    "INC-0024": {
+      "numero": 42,
+      "url": "https://github.com/GloedenJoao/profissional/issues/42",
       "estado": "open"
     }
   },
   "abertas": [
     {
-      "numero": 39,
-      "titulo": "INC-0021 · Tesouro Direto (CSV): o conector falhou de verdade nesta extração",
-      "url": "https://github.com/GloedenJoao/profissional/issues/39",
+      "numero": 41,
+      "titulo": "INC-0023 · BCB · SGS: o conector falhou de verdade nesta extração",
+      "url": "https://github.com/GloedenJoao/profissional/issues/41",
       "rotulos": [
-        "simulacao",
         "area:extracao",
-        "sev:alta"
+        "sev:alta",
+        "simulacao"
       ],
-      "criada_em": "2026-11-27T19:54:03Z"
+      "criada_em": "2026-12-02T08:49:46Z"
+    },
+    {
+      "numero": 42,
+      "titulo": "INC-0024 · Yahoo Finance: o conector falhou de verdade nesta extração",
+      "url": "https://github.com/GloedenJoao/profissional/issues/42",
+      "rotulos": [
+        "area:extracao",
+        "sev:alta",
+        "simulacao"
+      ],
+      "criada_em": "2026-12-02T08:49:47Z"
     },
     {
       "numero": 40,
@@ -34,14 +45,27 @@
         "sev:media"
       ],
       "criada_em": "2026-11-27T19:54:04Z"
+    },
+    {
+      "numero": 39,
+      "titulo": "INC-0021 · Tesouro Direto (CSV): o conector falhou de verdade nesta extração",
+      "url": "https://github.com/GloedenJoao/profissional/issues/39",
+      "rotulos": [
+        "simulacao",
+        "area:extracao",
+        "sev:alta"
+      ],
+      "criada_em": "2026-11-27T19:54:03Z"
     }
   ],
   "detalhes": {
-    "INC-0021": "dia 1, ação `corrigir_conector`",
-    "INC-0022": "dia 1, ação `aguardar`"
+    "INC-0023": "dia 0, ação `corrigir_conector`",
+    "INC-0024": "dia 0, ação `corrigir_conector`"
   },
   "log": [
-    "comentada #39 INC-0021",
-    "comentada #40 INC-0022"
+    "aberta #41 INC-0023",
+    "aberta #42 INC-0024",
+    "fechada #39 INC-0021",
+    "fechada #40 INC-0022"
   ]
 }

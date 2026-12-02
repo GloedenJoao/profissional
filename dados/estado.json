@@ -1,25 +1,25 @@
 {
   "versao": 1,
   "inicio": "2026-08-18",
-  "ultima_data": "2026-11-27",
-  "seq_incidente": 22,
+  "ultima_data": "2026-12-01",
+  "seq_incidente": 24,
   "extracao": {
-    "divida_tecnica": 20.25,
+    "divida_tecnica": 20.15,
     "equipe": 3,
     "orcamento_dia": 1200.0,
     "fontes": {
       "bcb_sgs": {
         "liberado_ate": {
-          "cdi": "2026-11-27",
-          "selic": "2026-11-27",
-          "dolar": "2026-11-27",
+          "cdi": "2026-11-30",
+          "selic": "2026-11-30",
+          "dolar": "2026-11-30",
           "ipca": "2026-10-01"
         },
         "alternativa_ligada": false
       },
       "bcb_ptax": {
         "liberado_ate": {
-          "dolar_ptax": "2026-11-27"
+          "dolar_ptax": "2026-12-01"
         },
         "alternativa_ligada": false
       },
@@ -32,20 +32,20 @@
       },
       "tesouro": {
         "liberado_ate": {
-          "tesouro": "2026-11-25"
+          "tesouro": "2026-11-30"
         },
         "alternativa_ligada": false
       },
       "yahoo": {
         "liberado_ate": {
-          "ibov": "2026-11-27",
-          "bova11": "2026-11-27"
+          "ibov": "2026-11-30",
+          "bova11": "2026-11-30"
         },
         "alternativa_ligada": false
       },
       "b3": {
         "liberado_ate": {
-          "bova11_b3": "2026-11-25"
+          "bova11_b3": "2026-12-01"
         },
         "alternativa_ligada": false
       }
@@ -138,13 +138,15 @@
       "fonte": "tesouro",
       "tipo": "falha_real",
       "aberto_em": "2026-11-26",
-      "estado": "aberto",
-      "dias": 1,
-      "esforco": 1,
+      "estado": "resolvido",
+      "dias": 2,
+      "esforco": 2,
       "acao": "corrigir_conector",
       "detalhe": "FonteIndisponivel: https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c: <urlopen error [Errno 104] Connection reset by peer>",
-      "resolvido_em": null,
-      "historico": [],
+      "resolvido_em": "2026-11-30",
+      "historico": [
+        "2026-11-30: resolvido (corrigir_conector)"
+      ],
       "acao_escolhida": "corrigir_conector"
     },
     {
@@ -152,68 +154,95 @@
       "fonte": "b3",
       "tipo": "fora_do_ar",
       "aberto_em": "2026-11-26",
-      "estado": "aberto",
-      "dias": 1,
+      "estado": "resolvido",
+      "dias": 2,
       "esforco": 0,
       "acao": "aguardar",
       "detalhe": "a fonte saiu do ar",
-      "resolvido_em": null,
+      "resolvido_em": "2026-11-30",
       "historico": [
-        "2026-11-27: ação → aguardar"
+        "2026-11-27: ação → aguardar",
+        "2026-11-30: resolvido (aguardar)"
       ],
       "acao_escolhida": "aguardar"
+    },
+    {
+      "id": "INC-0023",
+      "fonte": "bcb_sgs",
+      "tipo": "falha_real",
+      "aberto_em": "2026-12-01",
+      "estado": "aberto",
+      "dias": 0,
+      "esforco": 0,
+      "acao": "corrigir_conector",
+      "detalhe": "série cdi parada em 2026-11-30 (esperado 2026-12-01)",
+      "resolvido_em": null,
+      "historico": []
+    },
+    {
+      "id": "INC-0024",
+      "fonte": "yahoo",
+      "tipo": "falha_real",
+      "aberto_em": "2026-12-01",
+      "estado": "aberto",
+      "dias": 0,
+      "esforco": 0,
+      "acao": "corrigir_conector",
+      "detalhe": "série bova11 parada em 2026-11-30 (esperado 2026-12-01)",
+      "resolvido_em": null,
+      "historico": []
     }
   ],
   "alertas": {
-    "INC-0021": {
-      "titulo": "INC-0021 · Tesouro Direto (CSV): o conector falhou de verdade nesta extração",
+    "INC-0023": {
+      "titulo": "INC-0023 · BCB · SGS: o conector falhou de verdade nesta extração",
       "area": "extracao",
       "sev": "alta",
-      "aberto_em": "2026-11-26",
-      "corpo": "**Fonte:** Tesouro Direto (CSV)\n**Tipo:** `falha_real` — FonteIndisponivel: https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c: <urlopen error [Errno 104] Connection reset by peer>\n**Ação atual:** `corrigir_conector` · **dias aberto:** 1\n\nAções possíveis: `aguardar`, `fonte_alternativa`, `corrigir_conector`, `escalar`",
-      "detalhe": "dia 1, ação `corrigir_conector`"
+      "aberto_em": "2026-12-01",
+      "corpo": "**Fonte:** BCB · SGS\n**Tipo:** `falha_real` — série cdi parada em 2026-11-30 (esperado 2026-12-01)\n**Ação atual:** `corrigir_conector` · **dias aberto:** 0\n\nAções possíveis: `aguardar`, `fonte_alternativa`, `corrigir_conector`, `escalar`",
+      "detalhe": "dia 0, ação `corrigir_conector`"
     },
-    "INC-0022": {
-      "titulo": "INC-0022 · B3 · COTAHIST: a fonte saiu do ar",
+    "INC-0024": {
+      "titulo": "INC-0024 · Yahoo Finance: o conector falhou de verdade nesta extração",
       "area": "extracao",
-      "sev": "media",
-      "aberto_em": "2026-11-26",
-      "corpo": "**Fonte:** B3 · COTAHIST\n**Tipo:** `fora_do_ar` — a fonte saiu do ar\n**Ação atual:** `aguardar` · **dias aberto:** 1\n\nAções possíveis: `aguardar`, `fonte_alternativa`, `corrigir_conector`, `escalar`",
-      "detalhe": "dia 1, ação `aguardar`"
+      "sev": "alta",
+      "aberto_em": "2026-12-01",
+      "corpo": "**Fonte:** Yahoo Finance\n**Tipo:** `falha_real` — série bova11 parada em 2026-11-30 (esperado 2026-12-01)\n**Ação atual:** `corrigir_conector` · **dias aberto:** 0\n\nAções possíveis: `aguardar`, `fonte_alternativa`, `corrigir_conector`, `escalar`",
+      "detalhe": "dia 0, ação `corrigir_conector`"
     }
   },
   "dashboards": {
-    "credibilidade": 0.904,
+    "credibilidade": 0.902,
     "indicadores": {
       "cdi": {
         "nome": "CDI (% a.a.)",
-        "data_ref": "2026-11-27",
-        "defasagem": 0,
+        "data_ref": "2026-11-30",
+        "defasagem": 1,
         "via": "principal",
-        "estrategia": null,
+        "estrategia": "estimar",
         "valor": 13.65,
-        "confianca": 1.0,
+        "confianca": 0.6,
         "valor_anterior": 13.65
       },
       "selic": {
         "nome": "Selic meta (% a.a.)",
-        "data_ref": "2026-11-27",
-        "defasagem": 0,
+        "data_ref": "2026-11-30",
+        "defasagem": 1,
         "via": "principal",
-        "estrategia": null,
+        "estrategia": "usar_ontem",
         "valor": 13.75,
-        "confianca": 1.0,
+        "confianca": 0.8,
         "valor_anterior": 13.75
       },
       "dolar": {
         "nome": "Dólar PTAX (R$)",
-        "data_ref": "2026-11-27",
-        "defasagem": 0,
+        "data_ref": "2026-11-30",
+        "defasagem": 1,
         "via": "principal",
-        "estrategia": null,
-        "valor": 5.543,
-        "confianca": 1.0,
-        "valor_anterior": 5.7446
+        "estrategia": "estimar",
+        "valor": 5.4696,
+        "confianca": 0.6,
+        "valor_anterior": 5.5501
       },
       "ipca_12m": {
         "nome": "IPCA 12 meses (%)",
@@ -233,7 +262,7 @@
         "estrategia": null,
         "valor": 5.1715,
         "confianca": 1.0,
-        "valor_anterior": 5.1505
+        "valor_anterior": 5.1715
       },
       "focus_selic": {
         "nome": "Focus Selic fim do ano (%)",
@@ -247,57 +276,78 @@
       },
       "ibov": {
         "nome": "Ibovespa (pts)",
-        "data_ref": "2026-11-27",
-        "defasagem": 0,
+        "data_ref": "2026-11-30",
+        "defasagem": 1,
         "via": "principal",
-        "estrategia": null,
-        "valor": 176573.0,
-        "confianca": 1.0,
-        "valor_anterior": 176800.0
+        "estrategia": "estimar",
+        "valor": 181189.3049,
+        "confianca": 0.6,
+        "valor_anterior": 178348.0
       },
       "bova11": {
         "nome": "BOVA11 (R$)",
-        "data_ref": "2026-11-27",
-        "defasagem": 0,
+        "data_ref": "2026-11-30",
+        "defasagem": 1,
         "via": "principal",
-        "estrategia": null,
-        "valor": 174.01,
-        "confianca": 1.0,
-        "valor_anterior": 174.49
+        "estrategia": "estimar",
+        "valor": 178.8282,
+        "confianca": 0.6,
+        "valor_anterior": 175.97
       },
       "taxa_pre": {
         "nome": "Tesouro Prefixado (% a.a.)",
-        "data_ref": "2026-11-25",
-        "defasagem": 1,
+        "data_ref": "2026-11-30",
+        "defasagem": 0,
         "via": "principal",
-        "estrategia": "usar_ontem",
-        "valor": 14.89,
-        "confianca": 0.8,
-        "valor_anterior": 14.89
+        "estrategia": null,
+        "valor": 13.72,
+        "confianca": 1.0,
+        "valor_anterior": 13.72
       },
       "taxa_ipca": {
         "nome": "Tesouro IPCA+ (% a.a. real)",
-        "data_ref": "2026-11-25",
-        "defasagem": 1,
+        "data_ref": "2026-11-30",
+        "defasagem": 0,
         "via": "principal",
-        "estrategia": "usar_ontem",
-        "valor": 7.87,
-        "confianca": 0.8,
-        "valor_anterior": 7.87
+        "estrategia": null,
+        "valor": 7.44,
+        "confianca": 1.0,
+        "valor_anterior": 7.44
       }
     },
-    "estimativas": [],
-    "confianca_media": 0.96
+    "estimativas": [
+      {
+        "indicador": "cdi",
+        "data": "2026-12-01",
+        "valor": 13.65
+      },
+      {
+        "indicador": "dolar",
+        "data": "2026-12-01",
+        "valor": 5.4696
+      },
+      {
+        "indicador": "ibov",
+        "data": "2026-12-01",
+        "valor": 181189.3049
+      },
+      {
+        "indicador": "bova11",
+        "data": "2026-12-01",
+        "valor": 178.8282
+      }
+    ],
+    "confianca_media": 0.82
   },
   "executivos": {
     "alvo": {
-      "caixa": 0.25,
+      "caixa": 0.2,
       "prefixado": 0.15,
       "inflacao": 0.25,
       "dolar": 0.15,
-      "bolsa": 0.2
+      "bolsa": 0.25
     },
-    "ultima_decisao": "2026-11-27",
+    "ultima_decisao": "2026-11-30",
     "dias_sem_decisao": 0,
     "decisoes_recentes": [
       {
@@ -334,54 +384,49 @@
         "data": "2026-11-27",
         "autor": "times",
         "resumo": "Decidido: Ações (BOVA11) +5 p.p. (tendência de +3,3% em 20 pregões). Caixa fica em 25%."
+      },
+      {
+        "data": "2026-11-30",
+        "autor": "times",
+        "resumo": "Decidido: Ações (BOVA11) +5 p.p. (tendência de +5,7% em 20 pregões). Caixa fica em 20%."
       }
     ],
     "congelados": []
   },
   "fundo": {
-    "cota": 1.0428480336391803,
-    "cotas": 309877416.4844519,
-    "pl": 323155054.45,
-    "bench": 1.0358363154874417,
+    "cota": 1.0527549726047154,
+    "cotas": 312244492.39759177,
+    "pl": 328716942.04,
+    "bench": 1.03688874376905,
     "posicoes": {
       "caixa": {
-        "valor": 80788763.61285006,
+        "valor": 67419032.84766911,
         "preco": 1.0,
         "titulo": null
       },
       "prefixado": {
-        "valor": 48473258.16771003,
-        "preco": 747.25,
+        "valor": 49321646.8942888,
+        "preco": 764.52,
         "titulo": "2029-01-01"
       },
       "inflacao": {
-        "valor": 80788763.61285006,
-        "preco": 2503.19,
+        "valor": 82202744.82381468,
+        "preco": 2592.0,
         "titulo": "2035-05-15"
       },
       "dolar": {
-        "valor": 48473258.16771003,
-        "preco": 5.543,
+        "valor": 49486049.42172873,
+        "preco": 5.5686,
         "titulo": null
       },
       "bolsa": {
-        "valor": 64631010.890280046,
-        "preco": 174.01,
+        "valor": 80287468.05062811,
+        "preco": 171.87,
         "titulo": null
       }
     },
-    "fluxo_dia": 1248248.5,
+    "fluxo_dia": 1636417.59,
     "hist_cota": [
-      [
-        "2026-10-27",
-        1.0279194069468702,
-        1.0248501043072697
-      ],
-      [
-        "2026-10-28",
-        1.0273857458255697,
-        1.0253706051782454
-      ],
       [
         "2026-10-29",
         1.028509480354722,
@@ -481,13 +526,23 @@
         "2026-11-27",
         1.0428768030665168,
         1.0358363154874417
+      ],
+      [
+        "2026-11-30",
+        1.0583530645677288,
+        1.0363623960353514
+      ],
+      [
+        "2026-12-01",
+        1.0527549725987246,
+        1.03688874376905
       ]
     ],
-    "retorno_dia": -0.005591237620245937
+    "retorno_dia": -0.0052627647934510025
   },
   "gestora": {
-    "caixa": 2060225.92,
-    "receita_dia": 12774.94,
+    "caixa": 2062820.61,
+    "receita_dia": 12979.9,
     "custo_dia": 11700.0
   },
   "times": {
@@ -604,6 +659,10 @@
         [
           "2026-11-27",
           13.65
+        ],
+        [
+          "2026-11-30",
+          13.65
         ]
       ],
       "selic": [
@@ -717,6 +776,10 @@
         ],
         [
           "2026-11-27",
+          13.75
+        ],
+        [
+          "2026-11-30",
           13.75
         ]
       ],
@@ -836,6 +899,10 @@
         [
           "2026-11-27",
           5.543
+        ],
+        [
+          "2026-11-30",
+          5.5501
         ]
       ],
       "ipca_12m": [
@@ -1048,6 +1115,10 @@
         [
           "2026-11-25",
           14.89
+        ],
+        [
+          "2026-11-30",
+          13.72
         ]
       ],
       "taxa_ipca": [
@@ -1162,6 +1233,10 @@
         [
           "2026-11-25",
           7.87
+        ],
+        [
+          "2026-11-30",
+          7.44
         ]
       ],
       "ibov": [
@@ -1288,6 +1363,10 @@
         [
           "2026-11-27",
           176573.0
+        ],
+        [
+          "2026-11-30",
+          178348.0
         ]
       ],
       "bova11": [
@@ -1422,6 +1501,10 @@
         [
           "2026-11-27",
           174.01
+        ],
+        [
+          "2026-11-30",
+          175.97
         ]
       ]
     },
@@ -1431,7 +1514,7 @@
       "dolar": "2026-10-13"
     },
     "comite": {
-      "ultimo": "2026-11-27",
+      "ultimo": "2026-11-30",
       "contratou": "2026-10-08"
     }
   }
