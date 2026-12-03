@@ -1,0 +1,238 @@
+{
+  "data": "2026-12-02",
+  "decisao": {
+    "existe": true,
+    "autor": "times",
+    "intervencao": false
+  },
+  "decisoes": {
+    "extracao": {
+      "INC-0023": "corrigir_conector",
+      "INC-0024": "fonte_alternativa"
+    },
+    "dashboards": {},
+    "executivos": {
+      "alocacao": {
+        "caixa": 0.3,
+        "prefixado": 0.15,
+        "inflacao": 0.25,
+        "dolar": 0.1,
+        "bolsa": 0.2
+      },
+      "justificativa": "Decidido: Ações (BOVA11) -5 p.p. (tendência de +2,9% em 20 pregões); Dólar -5 p.p. (dólar +1,6% em 20 pregões). Caixa fica em 30%."
+    }
+  },
+  "ata": [
+    {
+      "hora": "08:00",
+      "area": "extracao",
+      "quem": "Bia",
+      "papel": "líder de Extração",
+      "texto": "Bom dia. Temos 2 incidente(s) aberto(s) e 3 pessoa(s) na equipe. Vamos priorizar.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:02",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0023 · BCB · SGS (o conector falhou de verdade nesta extração, aberto ontem): `corrigir_conector` — falha real no conector: só resolve mexendo no código.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "08:04",
+      "area": "extracao",
+      "quem": "Bia",
+      "papel": "líder de Extração",
+      "texto": "INC-0024 · Yahoo Finance (o conector falhou de verdade nesta extração, aberto ontem): `fonte_alternativa` — não tenho gente para corrigir agora; seguro com a alternativa.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "08:40",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0023 resolvido: BCB · SGS voltou após 1 dia(s) (corrigir_conector)",
+      "tipo": "evento"
+    },
+    {
+      "hora": "08:42",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0024 resolvido: Yahoo Finance voltou após 1 dia(s) (fonte_alternativa)",
+      "tipo": "evento"
+    },
+    {
+      "hora": "09:00",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Todos os números chegaram em dia. Credibilidade dos painéis em 90%. Publicando.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "09:40",
+      "area": "dashboards",
+      "quem": "Lia",
+      "papel": "analista de dados",
+      "texto": "Estimativa errada de dolar em 2026-12-01: 5.4696 vs real 5.5686",
+      "tipo": "alerta"
+    },
+    {
+      "hora": "09:42",
+      "area": "dashboards",
+      "quem": "Lia",
+      "papel": "analista de dados",
+      "texto": "Estimativa errada de ibov em 2026-12-01: 181189.3049 vs real 174631.0",
+      "tipo": "alerta"
+    },
+    {
+      "hora": "09:44",
+      "area": "dashboards",
+      "quem": "Lia",
+      "papel": "analista de dados",
+      "texto": "Estimativa errada de bova11 em 2026-12-01: 178.8282 vs real 171.87",
+      "tipo": "alerta"
+    },
+    {
+      "hora": "10:00",
+      "area": "executivos",
+      "quem": "Helena",
+      "papel": "CEO",
+      "texto": "Bom dia. Fundo +1,38% contra o CDI em 21 dias, caixa da gestora R$ 2.062.821, credibilidade dos painéis 76%.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:02",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "No painel de hoje: Dólar PTAX 5,59 (+2,22%); BOVA11 170,17 (-4,84%); Tesouro Prefixado 13,65 (-0,51%); Tesouro IPCA+ 7,40 (-0,54%).",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:04",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Comitê de investimentos (pauta: BOVA11 (R$) -3,3% no dia).",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:06",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Tesouro IPCA+ pagando 7,40% acima da inflação.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:08",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Selic em 13,75% e Focus para o fim do ano em 13,75%: Selic estável no horizonte.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:10",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Bolsa (BOVA11) +2,9% em 20 pregões.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:12",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Decidido: Ações (BOVA11) -5 p.p. (tendência de +2,9% em 20 pregões); Dólar -5 p.p. (dólar +1,6% em 20 pregões). Caixa fica em 30%.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "17:30",
+      "area": "fundo",
+      "quem": "Administrador",
+      "papel": "fechamento do fundo",
+      "texto": "Rebalanceamento: giro R$ 30,6 mi, custo R$ 15.294",
+      "tipo": "evento"
+    },
+    {
+      "hora": "18:00",
+      "area": "fundo",
+      "quem": "Administrador",
+      "papel": "fechamento do fundo",
+      "texto": "Fechamento: cota 1,052271 (-0,05% no dia), PL R$ 329,3 mi, fluxo de cotistas R$ 781 mil. Caixa da gestora R$ 2,06 mi.",
+      "tipo": "fechamento"
+    }
+  ],
+  "eventos": [
+    {
+      "area": "extracao",
+      "tipo": "resolvido",
+      "texto": "INC-0023 resolvido: BCB · SGS voltou após 1 dia(s) (corrigir_conector)",
+      "chave": "INC-0023"
+    },
+    {
+      "area": "extracao",
+      "tipo": "resolvido",
+      "texto": "INC-0024 resolvido: Yahoo Finance voltou após 1 dia(s) (fonte_alternativa)",
+      "chave": "INC-0024"
+    },
+    {
+      "area": "dashboards",
+      "tipo": "alerta",
+      "texto": "Estimativa errada de dolar em 2026-12-01: 5.4696 vs real 5.5686",
+      "chave": null
+    },
+    {
+      "area": "dashboards",
+      "tipo": "alerta",
+      "texto": "Estimativa errada de ibov em 2026-12-01: 181189.3049 vs real 174631.0",
+      "chave": null
+    },
+    {
+      "area": "dashboards",
+      "tipo": "alerta",
+      "texto": "Estimativa errada de bova11 em 2026-12-01: 178.8282 vs real 171.87",
+      "chave": null
+    },
+    {
+      "area": "fundo",
+      "tipo": "info",
+      "texto": "Rebalanceamento: giro R$ 30,6 mi, custo R$ 15.294",
+      "chave": null
+    }
+  ],
+  "incidentes_do_dia": [],
+  "alertas_abertos": [
+    "ERRO-bova11-2026-12-01",
+    "ERRO-dolar-2026-12-01",
+    "ERRO-ibov-2026-12-01"
+  ],
+  "alertas_fechados": [
+    "INC-0023",
+    "INC-0024"
+  ],
+  "resumo": {
+    "cota": 1.05227145,
+    "pl": 329346432.78,
+    "bench": 1.03741536,
+    "retorno_dia": -0.000459,
+    "fluxo": 780503.62,
+    "pesos": {
+      "caixa": 0.3,
+      "prefixado": 0.15,
+      "inflacao": 0.25,
+      "dolar": 0.1,
+      "bolsa": 0.2
+    },
+    "divida_tecnica": 19.4,
+    "incidentes_abertos": 0,
+    "credibilidade": 0.763,
+    "confianca_media": 1.0,
+    "caixa_gestora": 2064160.06
+  }
+}
