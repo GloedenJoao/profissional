@@ -1,5 +1,5 @@
 {
-  "data_ref": "2026-12-02",
+  "data_ref": "2026-12-03",
   "issues": {
     "ERRO-bova11-2026-12-01": {
       "numero": 43,
@@ -23,9 +23,9 @@
       "titulo": "Painel errou BOVA11 (R$) de 2026-12-01",
       "url": "https://github.com/GloedenJoao/profissional/issues/43",
       "rotulos": [
+        "simulacao",
         "area:dashboards",
-        "sev:media",
-        "simulacao"
+        "sev:media"
       ],
       "criada_em": "2026-12-03T13:16:48Z"
     },
@@ -34,9 +34,9 @@
       "titulo": "Painel errou Dólar PTAX (R$) de 2026-12-01",
       "url": "https://github.com/GloedenJoao/profissional/issues/44",
       "rotulos": [
+        "simulacao",
         "area:dashboards",
-        "sev:media",
-        "simulacao"
+        "sev:media"
       ],
       "criada_em": "2026-12-03T13:16:48Z"
     },
@@ -45,33 +45,11 @@
       "titulo": "Painel errou Ibovespa (pts) de 2026-12-01",
       "url": "https://github.com/GloedenJoao/profissional/issues/45",
       "rotulos": [
+        "simulacao",
         "area:dashboards",
-        "sev:media",
-        "simulacao"
+        "sev:media"
       ],
       "criada_em": "2026-12-03T13:16:49Z"
-    },
-    {
-      "numero": 42,
-      "titulo": "INC-0024 · Yahoo Finance: o conector falhou de verdade nesta extração",
-      "url": "https://github.com/GloedenJoao/profissional/issues/42",
-      "rotulos": [
-        "simulacao",
-        "area:extracao",
-        "sev:alta"
-      ],
-      "criada_em": "2026-12-02T08:49:47Z"
-    },
-    {
-      "numero": 41,
-      "titulo": "INC-0023 · BCB · SGS: o conector falhou de verdade nesta extração",
-      "url": "https://github.com/GloedenJoao/profissional/issues/41",
-      "rotulos": [
-        "simulacao",
-        "area:extracao",
-        "sev:alta"
-      ],
-      "criada_em": "2026-12-02T08:49:46Z"
     }
   ],
   "detalhes": {
@@ -79,11 +57,5 @@
     "ERRO-ibov-2026-12-01": null,
     "ERRO-bova11-2026-12-01": null
   },
-  "log": [
-    "aberta #43 ERRO-bova11-2026-12-01",
-    "aberta #44 ERRO-dolar-2026-12-01",
-    "aberta #45 ERRO-ibov-2026-12-01",
-    "fechada #41 INC-0023",
-    "fechada #42 INC-0024"
-  ]
+  "log": []
 }

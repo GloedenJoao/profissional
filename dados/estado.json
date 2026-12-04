@@ -1,25 +1,25 @@
 {
   "versao": 1,
   "inicio": "2026-08-18",
-  "ultima_data": "2026-12-02",
+  "ultima_data": "2026-12-03",
   "seq_incidente": 24,
   "extracao": {
-    "divida_tecnica": 19.4,
+    "divida_tecnica": 18.65,
     "equipe": 3,
     "orcamento_dia": 1200.0,
     "fontes": {
       "bcb_sgs": {
         "liberado_ate": {
-          "cdi": "2026-12-02",
-          "selic": "2026-12-02",
-          "dolar": "2026-12-02",
+          "cdi": "2026-12-03",
+          "selic": "2026-12-03",
+          "dolar": "2026-12-03",
           "ipca": "2026-10-01"
         },
         "alternativa_ligada": false
       },
       "bcb_ptax": {
         "liberado_ate": {
-          "dolar_ptax": "2026-12-02"
+          "dolar_ptax": "2026-12-03"
         },
         "alternativa_ligada": false
       },
@@ -32,20 +32,20 @@
       },
       "tesouro": {
         "liberado_ate": {
-          "tesouro": "2026-12-02"
+          "tesouro": "2026-12-03"
         },
         "alternativa_ligada": false
       },
       "yahoo": {
         "liberado_ate": {
-          "ibov": "2026-12-02",
-          "bova11": "2026-12-02"
+          "ibov": "2026-12-03",
+          "bova11": "2026-12-03"
         },
         "alternativa_ligada": false
       },
       "b3": {
         "liberado_ate": {
-          "bova11_b3": "2026-12-02"
+          "bova11_b3": "2026-12-03"
         },
         "alternativa_ligada": false
       }
@@ -227,11 +227,11 @@
     }
   },
   "dashboards": {
-    "credibilidade": 0.763,
+    "credibilidade": 0.764,
     "indicadores": {
       "cdi": {
         "nome": "CDI (% a.a.)",
-        "data_ref": "2026-12-02",
+        "data_ref": "2026-12-03",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
@@ -241,7 +241,7 @@
       },
       "selic": {
         "nome": "Selic meta (% a.a.)",
-        "data_ref": "2026-12-02",
+        "data_ref": "2026-12-03",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
@@ -251,13 +251,13 @@
       },
       "dolar": {
         "nome": "Dólar PTAX (R$)",
-        "data_ref": "2026-12-02",
+        "data_ref": "2026-12-03",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
-        "valor": 5.5912,
+        "valor": 5.6065,
         "confianca": 1.0,
-        "valor_anterior": 5.4696
+        "valor_anterior": 5.5912
       },
       "ipca_12m": {
         "nome": "IPCA 12 meses (%)",
@@ -291,43 +291,43 @@
       },
       "ibov": {
         "nome": "Ibovespa (pts)",
-        "data_ref": "2026-12-02",
+        "data_ref": "2026-12-03",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
-        "valor": 172625.0,
+        "valor": 170703.0,
         "confianca": 1.0,
-        "valor_anterior": 181189.3049
+        "valor_anterior": 172625.0
       },
       "bova11": {
         "nome": "BOVA11 (R$)",
-        "data_ref": "2026-12-02",
+        "data_ref": "2026-12-03",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
-        "valor": 170.17,
+        "valor": 168.36,
         "confianca": 1.0,
-        "valor_anterior": 178.8282
+        "valor_anterior": 170.17
       },
       "taxa_pre": {
         "nome": "Tesouro Prefixado (% a.a.)",
-        "data_ref": "2026-12-02",
+        "data_ref": "2026-12-03",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
-        "valor": 13.65,
+        "valor": 13.75,
         "confianca": 1.0,
-        "valor_anterior": 13.72
+        "valor_anterior": 13.65
       },
       "taxa_ipca": {
         "nome": "Tesouro IPCA+ (% a.a. real)",
-        "data_ref": "2026-12-02",
+        "data_ref": "2026-12-03",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
-        "valor": 7.4,
+        "valor": 7.42,
         "confianca": 1.0,
-        "valor_anterior": 7.44
+        "valor_anterior": 7.4
       }
     },
     "estimativas": [],
@@ -393,44 +393,39 @@
     "congelados": []
   },
   "fundo": {
-    "cota": 1.0522714520333183,
-    "cotas": 312986190.1542605,
-    "pl": 329346432.78,
-    "bench": 1.0374153588242354,
+    "cota": 1.0499313620099928,
+    "cotas": 312785759.51031965,
+    "pl": 328403578.5,
+    "bench": 1.037942241336675,
     "posicoes": {
       "caixa": {
-        "valor": 98803929.83410981,
+        "valor": 98630631.19875704,
         "preco": 1.0,
         "titulo": null
       },
       "prefixado": {
-        "valor": 49401964.91705491,
-        "preco": 766.27,
+        "valor": 49338138.9219515,
+        "preco": 765.28,
         "titulo": "2029-01-01"
       },
       "inflacao": {
-        "valor": 82336608.19509152,
-        "preco": 2602.2,
+        "valor": 82241368.32472521,
+        "preco": 2599.19,
         "titulo": "2035-05-15"
       },
       "dolar": {
-        "valor": 32934643.27803661,
-        "preco": 5.5912,
+        "valor": 33024767.051493824,
+        "preco": 5.6065,
         "titulo": null
       },
       "bolsa": {
-        "valor": 65869286.55607322,
-        "preco": 170.17,
+        "valor": 65168673.00100187,
+        "preco": 168.36,
         "titulo": null
       }
     },
-    "fluxo_dia": 780503.62,
+    "fluxo_dia": -210438.42,
     "hist_cota": [
-      [
-        "2026-10-30",
-        1.0271586373156825,
-        1.0264124001104027
-      ],
       [
         "2026-11-03",
         1.027905087895048,
@@ -535,13 +530,18 @@
         "2026-12-02",
         1.0523203164591401,
         1.0374153588242354
+      ],
+      [
+        "2026-12-03",
+        1.0499313620033732,
+        1.037942241336675
       ]
     ],
-    "retorno_dia": -0.0004592907029455917
+    "retorno_dia": -0.0022238463457349145
   },
   "gestora": {
-    "caixa": 2064160.06,
-    "receita_dia": 13039.45,
+    "caixa": 2065500.82,
+    "receita_dia": 13040.76,
     "custo_dia": 11700.0
   },
   "times": {
@@ -666,6 +666,10 @@
         [
           "2026-12-02",
           13.65
+        ],
+        [
+          "2026-12-03",
+          13.65
         ]
       ],
       "selic": [
@@ -787,6 +791,10 @@
         ],
         [
           "2026-12-02",
+          13.75
+        ],
+        [
+          "2026-12-03",
           13.75
         ]
       ],
@@ -914,6 +922,10 @@
         [
           "2026-12-02",
           5.5912
+        ],
+        [
+          "2026-12-03",
+          5.6065
         ]
       ],
       "ipca_12m": [
@@ -1134,6 +1146,10 @@
         [
           "2026-12-02",
           13.65
+        ],
+        [
+          "2026-12-03",
+          13.75
         ]
       ],
       "taxa_ipca": [
@@ -1256,6 +1272,10 @@
         [
           "2026-12-02",
           7.4
+        ],
+        [
+          "2026-12-03",
+          7.42
         ]
       ],
       "ibov": [
@@ -1390,6 +1410,10 @@
         [
           "2026-12-02",
           172625.0
+        ],
+        [
+          "2026-12-03",
+          170703.0
         ]
       ],
       "bova11": [
@@ -1532,6 +1556,10 @@
         [
           "2026-12-02",
           170.17
+        ],
+        [
+          "2026-12-03",
+          168.36
         ]
       ]
     },
