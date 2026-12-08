@@ -1,0 +1,86 @@
+{
+  "data": "2026-12-04",
+  "decisao": {
+    "existe": true,
+    "autor": "times",
+    "intervencao": false
+  },
+  "decisoes": {
+    "extracao": {},
+    "dashboards": {},
+    "executivos": {}
+  },
+  "ata": [
+    {
+      "hora": "08:00",
+      "area": "extracao",
+      "quem": "Bia",
+      "papel": "líder de Extração",
+      "texto": "Bom dia! Nenhum incidente aberto. Dívida técnica 19/100, equipe de 3. Seguimos monitorando.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "09:00",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Todos os números chegaram em dia. Credibilidade dos painéis em 76%. Publicando.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:00",
+      "area": "executivos",
+      "quem": "Helena",
+      "papel": "CEO",
+      "texto": "Bom dia. Fundo +0,79% contra o CDI em 21 dias, caixa da gestora R$ 2.065.501, credibilidade dos painéis 76%.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:02",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "No painel de hoje: Dólar PTAX 5,69 (+1,55%); BOVA11 167,55 (-0,48%); Tesouro Prefixado 14,03 (+2,04%); Tesouro IPCA+ 7,53 (+1,48%).",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:04",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Sem pauta extraordinária: mantemos o alvo até o comitê de segunda.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "18:00",
+      "area": "fundo",
+      "quem": "Administrador",
+      "papel": "fechamento do fundo",
+      "texto": "Fechamento: cota 1,047831 (-0,20% no dia), PL R$ 327,7 mi, fluxo de cotistas R$ -20 mil. Caixa da gestora R$ 2,07 mi.",
+      "tipo": "fechamento"
+    }
+  ],
+  "eventos": [],
+  "incidentes_do_dia": [],
+  "alertas_abertos": [],
+  "alertas_fechados": [],
+  "resumo": {
+    "cota": 1.04783137,
+    "pl": 327726396.59,
+    "bench": 1.03846939,
+    "retorno_dia": -0.002,
+    "fluxo": -20334.31,
+    "pesos": {
+      "caixa": 0.301,
+      "prefixado": 0.1499,
+      "inflacao": 0.2489,
+      "dolar": 0.1023,
+      "bolsa": 0.1979
+    },
+    "divida_tecnica": 17.9,
+    "incidentes_abertos": 0,
+    "credibilidade": 0.765,
+    "confianca_media": 1.0,
+    "caixa_gestora": 2066807.16
+  }
+}

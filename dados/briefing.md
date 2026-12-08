@@ -1,15 +1,15 @@
-# Briefing · fechamento de 2026-12-03
+# Briefing · fechamento de 2026-12-04
 
-Os times decidem sozinhos. Diretriz do conselho (opcional): `empresa/decisoes/2026-12-04.json` vale por cima deles nesse dia.
+Os times decidem sozinhos. Diretriz do conselho (opcional): `empresa/decisoes/2026-12-07.json` vale por cima deles nesse dia.
 
 ## Fundo
-- Cota 1.049931 · PL R$ 328,403,578 · dia -0.22% · 21d +2.14% vs CDI +1.07% · desde o início +4.99% vs CDI +3.79%
-- Fluxo de cotistas no dia: R$ -210,438 · caixa da gestora R$ 2,065,501
-- Alocação (atual → alvo): caixa 30.0%→30%, prefixado 15.0%→15%, inflacao 25.0%→25%, dolar 10.1%→10%, bolsa 19.8%→20%
+- Cota 1.047831 · PL R$ 327,726,397 · dia -0.20% · 21d +1.86% vs CDI +1.07% · desde o início +4.78% vs CDI +3.85%
+- Fluxo de cotistas no dia: R$ -20,334 · caixa da gestora R$ 2,066,807
+- Alocação (atual → alvo): caixa 30.1%→30%, prefixado 15.0%→15%, inflacao 24.9%→25%, dolar 10.2%→10%, bolsa 19.8%→20%
 - Limites: caixa 10%–100%, prefixado 0%–40%, inflacao 0%–40%, dolar 0%–20%, bolsa 0%–30%
 
 ## Extração
-- Dívida técnica 18.6/100 · equipe 3 · orçamento R$ 1,200/dia
+- Dívida técnica 17.9/100 · equipe 3 · orçamento R$ 1,200/dia
 - Nenhum incidente aberto.
 
 ## Dashboards
@@ -17,16 +17,16 @@ Os times decidem sozinhos. Diretriz do conselho (opcional): `empresa/decisoes/20
 
 | indicador | valor | ref | defasagem | estratégia | confiança |
 |---|---|---|---|---|---|
-| cdi | 13.65 | 2026-12-03 | 0 | — | 100% |
-| selic | 13.75 | 2026-12-03 | 0 | — | 100% |
-| dolar | 5.6065 | 2026-12-03 | 0 | — | 100% |
+| cdi | 13.65 | 2026-12-04 | 0 | — | 100% |
+| selic | 13.75 | 2026-12-04 | 0 | — | 100% |
+| dolar | 5.6934 | 2026-12-04 | 0 | — | 100% |
 | ipca_12m | 4.63 | 2026-10-01 | 0 | — | 100% |
-| focus_ipca | 5.1715 | 2026-11-27 | 0 | — | 100% |
-| focus_selic | 13.75 | 2026-11-27 | 0 | — | 100% |
-| ibov | 170703.0 | 2026-12-03 | 0 | — | 100% |
-| bova11 | 168.36 | 2026-12-03 | 0 | — | 100% |
-| taxa_pre | 13.75 | 2026-12-03 | 0 | — | 100% |
-| taxa_ipca | 7.42 | 2026-12-03 | 0 | — | 100% |
+| focus_ipca | 5.1822 | 2026-12-04 | 0 | — | 100% |
+| focus_selic | 13.75 | 2026-12-04 | 0 | — | 100% |
+| ibov | 170285.0 | 2026-12-04 | 0 | — | 100% |
+| bova11 | 167.55 | 2026-12-04 | 0 | — | 100% |
+| taxa_pre | 14.03 | 2026-12-04 | 0 | — | 100% |
+| taxa_ipca | 7.53 | 2026-12-04 | 0 | — | 100% |
 
 ## Alertas ativos
 - [media] ERRO-bova11-2026-12-01 — Painel errou BOVA11 (R$) de 2026-12-01
@@ -48,4 +48,3 @@ Os times decidem sozinhos. Diretriz do conselho (opcional): `empresa/decisoes/20
 - 2026-11-30 · extracao · INC-0021 resolvido: Tesouro Direto (CSV) voltou após 2 dia(s) (corrigir_conector)
 - 2026-11-30 · extracao · INC-0022 resolvido: B3 · COTAHIST voltou após 2 dia(s) (aguardar)
 - 2026-11-30 · fundo · Rebalanceamento: giro R$ 17,6 mi, custo R$ 8.817
-- 2026-11-27 · fundo · Rebalanceamento: giro R$ 17,8 mi, custo R$ 8.915
