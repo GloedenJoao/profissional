@@ -9,9 +9,9 @@
     "modo": "diario",
     "inicio": "2026-08-18"
   },
-  "data_referencia": "2026-12-07",
-  "proximo_dia_util": "2026-12-08",
-  "proximo_fechamento_em": "2026-12-09",
+  "data_referencia": "2026-12-08",
+  "proximo_dia_util": "2026-12-09",
+  "proximo_fechamento_em": "2026-12-10",
   "feriados": [
     "2026-01-01",
     "2026-02-16",
@@ -44,25 +44,25 @@
     "2027-12-25",
     "2027-12-31"
   ],
-  "gerado_em": "2026-12-08T22:18:29+00:00",
+  "gerado_em": "2026-12-10T01:25:27+00:00",
   "resumo": {
-    "cota": 1.046696,
-    "pl": 328517533.58,
-    "retorno_dia": -0.0010834418325862405,
-    "retorno_mes": 0.019653810122512327,
-    "cdi_mes": 0.01071982071818156,
-    "retorno_total": 0.04669610564122362,
-    "cdi_total": 0.03899680927673077,
-    "fluxo_dia": 1146240.35,
+    "cota": 1.045707,
+    "pl": 327722323.38,
+    "retorno_dia": -0.0009446217780124666,
+    "retorno_mes": 0.01360840877483449,
+    "cdi_mes": 0.010719814192946986,
+    "retorno_total": 0.0457073737048741,
+    "cdi_total": 0.03952449497622634,
+    "fluxo_dia": -484885.38,
     "incidentes_abertos": 0,
-    "credibilidade": 0.766,
+    "credibilidade": 0.767,
     "confianca_media": 1.0,
-    "divida_tecnica": 17.15,
-    "caixa_gestora": 2068098.95,
+    "divida_tecnica": 16.4,
+    "caixa_gestora": 2069423.56,
     "alertas": 3
   },
   "extracao": {
-    "divida_tecnica": 17.15,
+    "divida_tecnica": 16.4,
     "equipe": 3,
     "orcamento_dia": 1200.0,
     "fontes": [
@@ -78,9 +78,9 @@
         "real": "ok",
         "erro_real": null,
         "liberado_ate": {
-          "cdi": "2026-12-07",
-          "selic": "2026-12-07",
-          "dolar": "2026-12-07",
+          "cdi": "2026-12-08",
+          "selic": "2026-12-08",
+          "dolar": "2026-12-08",
           "ipca": "2026-10-01"
         },
         "alternativa_ligada": false,
@@ -95,7 +95,7 @@
         "real": "ok",
         "erro_real": null,
         "liberado_ate": {
-          "dolar_ptax": "2026-12-07"
+          "dolar_ptax": "2026-12-08"
         },
         "alternativa_ligada": false,
         "incidente": null
@@ -125,7 +125,7 @@
         "real": "ok",
         "erro_real": null,
         "liberado_ate": {
-          "tesouro": "2026-12-07"
+          "tesouro": "2026-12-08"
         },
         "alternativa_ligada": false,
         "incidente": null
@@ -140,8 +140,8 @@
         "real": "ok",
         "erro_real": null,
         "liberado_ate": {
-          "ibov": "2026-12-07",
-          "bova11": "2026-12-07"
+          "ibov": "2026-12-08",
+          "bova11": "2026-12-08"
         },
         "alternativa_ligada": false,
         "incidente": null
@@ -155,7 +155,7 @@
         "real": "ok",
         "erro_real": null,
         "liberado_ate": {
-          "bova11_b3": "2026-12-07"
+          "bova11_b3": "2026-12-08"
         },
         "alternativa_ligada": false,
         "incidente": null
@@ -272,17 +272,6 @@
       }
     ],
     "disponibilidade": [
-      {
-        "data": "2026-11-09",
-        "fontes": {
-          "bcb_sgs": "atraso",
-          "bcb_ptax": "ok",
-          "bcb_focus": "ok",
-          "tesouro": "ok",
-          "yahoo": "ok",
-          "b3": "ok"
-        }
-      },
       {
         "data": "2026-11-10",
         "fontes": {
@@ -491,17 +480,28 @@
           "yahoo": "ok",
           "b3": "ok"
         }
+      },
+      {
+        "data": "2026-12-08",
+        "fontes": {
+          "bcb_sgs": "ok",
+          "bcb_ptax": "ok",
+          "bcb_focus": "ok",
+          "tesouro": "ok",
+          "yahoo": "ok",
+          "b3": "ok"
+        }
       }
     ]
   },
   "dashboards": {
-    "credibilidade": 0.766,
+    "credibilidade": 0.767,
     "confianca_media": 1.0,
     "indicadores": [
       {
         "id": "cdi",
         "nome": "CDI (% a.a.)",
-        "data_ref": "2026-12-07",
+        "data_ref": "2026-12-08",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
@@ -512,7 +512,7 @@
       {
         "id": "selic",
         "nome": "Selic meta (% a.a.)",
-        "data_ref": "2026-12-07",
+        "data_ref": "2026-12-08",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
@@ -523,13 +523,13 @@
       {
         "id": "dolar",
         "nome": "Dólar PTAX (R$)",
-        "data_ref": "2026-12-07",
+        "data_ref": "2026-12-08",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
-        "valor": 5.6706,
+        "valor": 5.7726,
         "confianca": 1.0,
-        "valor_anterior": 5.6934
+        "valor_anterior": 5.6706
       },
       {
         "id": "ipca_12m",
@@ -567,46 +567,46 @@
       {
         "id": "ibov",
         "nome": "Ibovespa (pts)",
-        "data_ref": "2026-12-07",
+        "data_ref": "2026-12-08",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
-        "valor": 168867.0,
+        "valor": 167726.0,
         "confianca": 1.0,
-        "valor_anterior": 170285.0
+        "valor_anterior": 168867.0
       },
       {
         "id": "bova11",
         "nome": "BOVA11 (R$)",
-        "data_ref": "2026-12-07",
+        "data_ref": "2026-12-08",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
-        "valor": 166.36,
+        "valor": 165.1,
         "confianca": 1.0,
-        "valor_anterior": 167.55
+        "valor_anterior": 166.36
       },
       {
         "id": "taxa_pre",
         "nome": "Tesouro Prefixado (% a.a.)",
-        "data_ref": "2026-12-07",
+        "data_ref": "2026-12-08",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
-        "valor": 13.95,
+        "valor": 14.12,
         "confianca": 1.0,
-        "valor_anterior": 14.03
+        "valor_anterior": 13.95
       },
       {
         "id": "taxa_ipca",
         "nome": "Tesouro IPCA+ (% a.a. real)",
-        "data_ref": "2026-12-07",
+        "data_ref": "2026-12-08",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
-        "valor": 7.52,
+        "valor": 7.62,
         "confianca": 1.0,
-        "valor_anterior": 7.53
+        "valor_anterior": 7.52
       }
     ],
     "estimativas_pendentes": [],
@@ -621,11 +621,11 @@
       "bolsa": 0.2
     },
     "pesos": {
-      "caixa": 0.25,
-      "prefixado": 0.15,
-      "inflacao": 0.25,
-      "dolar": 0.15,
-      "bolsa": 0.2
+      "caixa": 0.24921459249159927,
+      "prefixado": 0.14998378679012547,
+      "inflacao": 0.24876614295707308,
+      "dolar": 0.15306864545416182,
+      "bolsa": 0.19896683230704043
     },
     "limites": {
       "caixa": [
@@ -705,8 +705,8 @@
       }
     ],
     "gestora": {
-      "caixa": 2068098.95,
-      "receita_dia": 12991.79,
+      "caixa": 2069423.56,
+      "receita_dia": 13024.61,
       "custo_dia": 11700.0
     }
   },
@@ -752,6 +752,15 @@
     }
   ],
   "dias": [
+    {
+      "data": "2026-12-08",
+      "eventos": [],
+      "decisao": {
+        "existe": true,
+        "autor": "times",
+        "intervencao": false
+      }
+    },
     {
       "data": "2026-12-07",
       "eventos": [
@@ -1013,15 +1022,6 @@
         "autor": "times",
         "intervencao": false
       }
-    },
-    {
-      "data": "2026-11-16",
-      "eventos": [],
-      "decisao": {
-        "existe": true,
-        "autor": "times",
-        "intervencao": false
-      }
     }
   ],
   "ata": [
@@ -1030,7 +1030,7 @@
       "area": "extracao",
       "quem": "Bia",
       "papel": "líder de Extração",
-      "texto": "Bom dia! Nenhum incidente aberto. Dívida técnica 18/100, equipe de 3. Seguimos monitorando.",
+      "texto": "Bom dia! Nenhum incidente aberto. Dívida técnica 17/100, equipe de 3. Seguimos monitorando.",
       "tipo": "fala"
     },
     {
@@ -1038,7 +1038,7 @@
       "area": "dashboards",
       "quem": "Caio",
       "papel": "líder de Dashboards",
-      "texto": "Todos os números chegaram em dia. Credibilidade dos painéis em 76%. Publicando.",
+      "texto": "Todos os números chegaram em dia. Credibilidade dos painéis em 77%. Publicando.",
       "tipo": "fala"
     },
     {
@@ -1046,7 +1046,7 @@
       "area": "executivos",
       "quem": "Helena",
       "papel": "CEO",
-      "texto": "Bom dia. Fundo +0,90% contra o CDI em 21 dias, caixa da gestora R$ 2.066.807, credibilidade dos painéis 77%.",
+      "texto": "Bom dia. Fundo +0,29% contra o CDI em 21 dias, caixa da gestora R$ 2.068.099, credibilidade dos painéis 77%.",
       "tipo": "fala"
     },
     {
@@ -1054,7 +1054,7 @@
       "area": "executivos",
       "quem": "Rafael",
       "papel": "CIO",
-      "texto": "No painel de hoje: Dólar PTAX 5,67 (-0,40%); BOVA11 166,36 (-0,71%); Tesouro Prefixado 13,95 (-0,57%); Tesouro IPCA+ 7,52 (-0,13%).",
+      "texto": "No painel de hoje: Dólar PTAX 5,77 (+1,80%); BOVA11 165,10 (-0,76%); Tesouro Prefixado 14,12 (+1,22%); Tesouro IPCA+ 7,62 (+1,33%).",
       "tipo": "fala"
     },
     {
@@ -1062,55 +1062,15 @@
       "area": "executivos",
       "quem": "Rafael",
       "papel": "CIO",
-      "texto": "Comitê de investimentos (reunião semanal).",
+      "texto": "Sem pauta extraordinária: mantemos o alvo até o comitê de segunda.",
       "tipo": "fala"
-    },
-    {
-      "hora": "10:06",
-      "area": "executivos",
-      "quem": "Rafael",
-      "papel": "CIO",
-      "texto": "Tesouro IPCA+ pagando 7,52% acima da inflação.",
-      "tipo": "fala"
-    },
-    {
-      "hora": "10:08",
-      "area": "executivos",
-      "quem": "Rafael",
-      "papel": "CIO",
-      "texto": "Selic em 13,75% e Focus para o fim do ano em 13,75%: Selic estável no horizonte.",
-      "tipo": "fala"
-    },
-    {
-      "hora": "10:10",
-      "area": "executivos",
-      "quem": "Rafael",
-      "papel": "CIO",
-      "texto": "Bolsa (BOVA11) +2,0% em 20 pregões.",
-      "tipo": "fala"
-    },
-    {
-      "hora": "10:12",
-      "area": "executivos",
-      "quem": "Rafael",
-      "papel": "CIO",
-      "texto": "Decidido: Dólar +5 p.p. (dólar +5,5% em 20 pregões). Caixa fica em 25%.",
-      "tipo": "decisao"
-    },
-    {
-      "hora": "17:30",
-      "area": "fundo",
-      "quem": "Administrador",
-      "papel": "fechamento do fundo",
-      "texto": "Rebalanceamento: giro R$ 17,7 mi, custo R$ 8.850",
-      "tipo": "evento"
     },
     {
       "hora": "18:00",
       "area": "fundo",
       "quem": "Administrador",
       "papel": "fechamento do fundo",
-      "texto": "Fechamento: cota 1,046696 (-0,11% no dia), PL R$ 328,5 mi, fluxo de cotistas R$ 1.146 mil. Caixa da gestora R$ 2,07 mi.",
+      "texto": "Fechamento: cota 1,045707 (-0,09% no dia), PL R$ 327,7 mi, fluxo de cotistas R$ -485 mil. Caixa da gestora R$ 2,07 mi.",
       "tipo": "fechamento"
     }
   ],
@@ -1189,7 +1149,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "historico": [
     {
@@ -2616,6 +2577,25 @@
         "dolar": 0.15,
         "bolsa": 0.2
       }
+    },
+    {
+      "data": "2026-12-08",
+      "cota": 1.04570737,
+      "bench": 1.03952449,
+      "pl": 327722323.38,
+      "fluxo": -484885.38,
+      "divida_tecnica": 16.4,
+      "credibilidade": 0.767,
+      "confianca_media": 1.0,
+      "incidentes_abertos": 0.0,
+      "caixa_gestora": 2069423.56,
+      "pesos": {
+        "caixa": 0.2492,
+        "prefixado": 0.15,
+        "inflacao": 0.2488,
+        "dolar": 0.1531,
+        "bolsa": 0.199
+      }
     }
   ],
   "nomes": {
@@ -2686,7 +2666,7 @@
   "status_areas": {
     "extracao": {
       "nivel": "ok",
-      "texto": "todas as fontes no ar · dívida técnica 17/100"
+      "texto": "todas as fontes no ar · dívida técnica 16/100"
     },
     "dashboards": {
       "nivel": "aviso",
@@ -2698,15 +2678,15 @@
     },
     "fundo": {
       "nivel": "ok",
-      "texto": "21d +1,97% vs CDI +1,07%"
+      "texto": "21d +1,36% vs CDI +1,07%"
     }
   },
   "decisao_proxima": {
-    "data": "2026-12-08",
-    "caminho": "empresa/decisoes/2026-12-08.json",
+    "data": "2026-12-09",
+    "caminho": "empresa/decisoes/2026-12-09.json",
     "existe": false,
     "modelo": {
-      "data": "2026-12-08",
+      "data": "2026-12-09",
       "autor": "conselho",
       "executivos": {
         "alocacao": {
@@ -2722,8 +2702,8 @@
       },
       "observacoes": ""
     },
-    "link_criar": "https://github.com/GloedenJoao/profissional/new/main/empresa/decisoes?filename=2026-12-08.json&value=%7B%0A%20%20%22data%22%3A%20%222026-12-08%22%2C%0A%20%20%22autor%22%3A%20%22conselho%22%2C%0A%20%20%22executivos%22%3A%20%7B%0A%20%20%20%20%22alocacao%22%3A%20%7B%0A%20%20%20%20%20%20%22caixa%22%3A%200.25%2C%0A%20%20%20%20%20%20%22prefixado%22%3A%200.15%2C%0A%20%20%20%20%20%20%22inflacao%22%3A%200.25%2C%0A%20%20%20%20%20%20%22dolar%22%3A%200.15%2C%0A%20%20%20%20%20%20%22bolsa%22%3A%200.2%0A%20%20%20%20%7D%2C%0A%20%20%20%20%22equipe_extracao%22%3A%203%2C%0A%20%20%20%20%22orcamento_extracao_dia%22%3A%201200.0%2C%0A%20%20%20%20%22justificativa%22%3A%20%22%22%0A%20%20%7D%2C%0A%20%20%22observacoes%22%3A%20%22%22%0A%7D%0A",
-    "link_ver": "https://github.com/GloedenJoao/profissional/blob/main/empresa/decisoes/2026-12-08.json",
+    "link_criar": "https://github.com/GloedenJoao/profissional/new/main/empresa/decisoes?filename=2026-12-09.json&value=%7B%0A%20%20%22data%22%3A%20%222026-12-09%22%2C%0A%20%20%22autor%22%3A%20%22conselho%22%2C%0A%20%20%22executivos%22%3A%20%7B%0A%20%20%20%20%22alocacao%22%3A%20%7B%0A%20%20%20%20%20%20%22caixa%22%3A%200.25%2C%0A%20%20%20%20%20%20%22prefixado%22%3A%200.15%2C%0A%20%20%20%20%20%20%22inflacao%22%3A%200.25%2C%0A%20%20%20%20%20%20%22dolar%22%3A%200.15%2C%0A%20%20%20%20%20%20%22bolsa%22%3A%200.2%0A%20%20%20%20%7D%2C%0A%20%20%20%20%22equipe_extracao%22%3A%203%2C%0A%20%20%20%20%22orcamento_extracao_dia%22%3A%201200.0%2C%0A%20%20%20%20%22justificativa%22%3A%20%22%22%0A%20%20%7D%2C%0A%20%20%22observacoes%22%3A%20%22%22%0A%7D%0A",
+    "link_ver": "https://github.com/GloedenJoao/profissional/blob/main/empresa/decisoes/2026-12-09.json",
     "link_pasta": "https://github.com/GloedenJoao/profissional/tree/main/empresa/decisoes"
   },
   "tarefas": [
