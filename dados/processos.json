@@ -1,6 +1,26 @@
 {
-  "data_ref": "2026-12-11",
+  "data_ref": "2026-12-14",
   "issues": {
+    "DEFAS-ibov": {
+      "numero": 21,
+      "url": "https://github.com/GloedenJoao/profissional/issues/21",
+      "estado": "open"
+    },
+    "DEFAS-cdi": {
+      "numero": 24,
+      "url": "https://github.com/GloedenJoao/profissional/issues/24",
+      "estado": "open"
+    },
+    "DEFAS-dolar": {
+      "numero": 25,
+      "url": "https://github.com/GloedenJoao/profissional/issues/25",
+      "estado": "open"
+    },
+    "DEFAS-selic": {
+      "numero": 26,
+      "url": "https://github.com/GloedenJoao/profissional/issues/26",
+      "estado": "open"
+    },
     "INC-0025": {
       "numero": 46,
       "url": "https://github.com/GloedenJoao/profissional/issues/46",
@@ -13,6 +33,50 @@
     }
   },
   "abertas": [
+    {
+      "numero": 21,
+      "titulo": "Painel: Ibovespa (pts) defasado",
+      "url": "https://github.com/GloedenJoao/profissional/issues/21",
+      "rotulos": [
+        "simulacao",
+        "area:dashboards",
+        "sev:media"
+      ],
+      "criada_em": "2026-10-08T17:51:36Z"
+    },
+    {
+      "numero": 24,
+      "titulo": "Painel: CDI (% a.a.) defasado",
+      "url": "https://github.com/GloedenJoao/profissional/issues/24",
+      "rotulos": [
+        "simulacao",
+        "area:dashboards",
+        "sev:media"
+      ],
+      "criada_em": "2026-10-12T20:15:32Z"
+    },
+    {
+      "numero": 25,
+      "titulo": "Painel: Dólar PTAX (R$) defasado",
+      "url": "https://github.com/GloedenJoao/profissional/issues/25",
+      "rotulos": [
+        "simulacao",
+        "area:dashboards",
+        "sev:media"
+      ],
+      "criada_em": "2026-10-12T20:15:32Z"
+    },
+    {
+      "numero": 26,
+      "titulo": "Painel: Selic meta (% a.a.) defasado",
+      "url": "https://github.com/GloedenJoao/profissional/issues/26",
+      "rotulos": [
+        "simulacao",
+        "area:dashboards",
+        "sev:media"
+      ],
+      "criada_em": "2026-10-12T20:15:33Z"
+    },
     {
       "numero": 46,
       "titulo": "INC-0025 · BCB · SGS: o conector falhou de verdade nesta extração",
@@ -37,11 +101,19 @@
     }
   ],
   "detalhes": {
-    "INC-0025": "dia 1, ação `corrigir_conector`",
-    "INC-0026": "dia 1, ação `fonte_alternativa`"
+    "INC-0025": "dia 2, ação `corrigir_conector`",
+    "INC-0026": "dia 2, ação `fonte_alternativa`",
+    "DEFAS-cdi": "3 dias úteis de defasagem; estratégia `estimar`",
+    "DEFAS-selic": "3 dias úteis de defasagem; estratégia `usar_ontem`",
+    "DEFAS-dolar": "3 dias úteis de defasagem; estratégia `suspender`",
+    "DEFAS-ibov": "3 dias úteis de defasagem; estratégia `usar_ontem`"
   },
   "log": [
     "comentada #46 INC-0025",
-    "comentada #47 INC-0026"
+    "comentada #47 INC-0026",
+    "reaberta #24 DEFAS-cdi",
+    "reaberta #25 DEFAS-dolar",
+    "reaberta #21 DEFAS-ibov",
+    "reaberta #26 DEFAS-selic"
   ]
 }
