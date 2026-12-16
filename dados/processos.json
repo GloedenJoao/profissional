@@ -108,12 +108,5 @@
     "DEFAS-dolar": "4 dias úteis de defasagem; estratégia `suspender`",
     "DEFAS-ibov": "4 dias úteis de defasagem; estratégia `usar_ontem`"
   },
-  "log": [
-    "comentada #46 INC-0025",
-    "comentada #47 INC-0026",
-    "comentada #24 DEFAS-cdi",
-    "comentada #25 DEFAS-dolar",
-    "comentada #21 DEFAS-ibov",
-    "comentada #26 DEFAS-selic"
-  ]
+  "log": []
 }
