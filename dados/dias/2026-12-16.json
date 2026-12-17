@@ -1,0 +1,141 @@
+{
+  "data": "2026-12-16",
+  "decisao": {
+    "existe": true,
+    "autor": "times",
+    "intervencao": false
+  },
+  "decisoes": {
+    "extracao": {
+      "INC-0025": "corrigir_conector",
+      "INC-0026": "fonte_alternativa"
+    },
+    "dashboards": {},
+    "executivos": {}
+  },
+  "ata": [
+    {
+      "hora": "08:00",
+      "area": "extracao",
+      "quem": "Bia",
+      "papel": "líder de Extração",
+      "texto": "Bom dia. Temos 2 incidente(s) aberto(s) e 3 pessoa(s) na equipe. Vamos priorizar.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:02",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0025 · BCB · SGS (aberto há 3 dias): seguimos com `corrigir_conector`.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:04",
+      "area": "extracao",
+      "quem": "Bia",
+      "papel": "líder de Extração",
+      "texto": "INC-0026 · Yahoo Finance (aberto há 3 dias): seguimos com `fonte_alternativa`.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:40",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0025 resolvido: BCB · SGS voltou após 4 dia(s) (corrigir_conector)",
+      "tipo": "evento"
+    },
+    {
+      "hora": "08:42",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0026 resolvido: Yahoo Finance voltou após 4 dia(s) (fonte_alternativa)",
+      "tipo": "evento"
+    },
+    {
+      "hora": "09:00",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Todos os números chegaram em dia. Credibilidade dos painéis em 76%. Publicando.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:00",
+      "area": "executivos",
+      "quem": "Helena",
+      "papel": "CEO",
+      "texto": "Bom dia. Fundo -0,77% contra o CDI em 21 dias, caixa da gestora R$ 2.075.924, credibilidade dos painéis 80%.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:02",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "No painel de hoje: Dólar PTAX 5,77; BOVA11 161,05 (+0,47%); Tesouro Prefixado 13,71 (-0,87%); Tesouro IPCA+ 7,52 (+0,40%).",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:04",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Sem pauta extraordinária: mantemos o alvo até o comitê de segunda.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "18:00",
+      "area": "fundo",
+      "quem": "Administrador",
+      "papel": "fechamento do fundo",
+      "texto": "Fechamento: cota 1,045678 (+0,05% no dia), PL R$ 325,8 mi, fluxo de cotistas R$ -735 mil. Caixa da gestora R$ 2,08 mi.",
+      "tipo": "fechamento"
+    }
+  ],
+  "eventos": [
+    {
+      "area": "extracao",
+      "tipo": "resolvido",
+      "texto": "INC-0025 resolvido: BCB · SGS voltou após 4 dia(s) (corrigir_conector)",
+      "chave": "INC-0025"
+    },
+    {
+      "area": "extracao",
+      "tipo": "resolvido",
+      "texto": "INC-0026 resolvido: Yahoo Finance voltou após 4 dia(s) (fonte_alternativa)",
+      "chave": "INC-0026"
+    }
+  ],
+  "incidentes_do_dia": [],
+  "alertas_abertos": [],
+  "alertas_fechados": [
+    "DEFAS-cdi",
+    "DEFAS-dolar",
+    "DEFAS-ibov",
+    "DEFAS-selic",
+    "INC-0025",
+    "INC-0026"
+  ],
+  "resumo": {
+    "cota": 1.0456782,
+    "pl": 325758457.03,
+    "bench": 1.04269624,
+    "retorno_dia": 0.00047,
+    "fluxo": -734717.43,
+    "pesos": {
+      "caixa": 0.2967,
+      "prefixado": 0.1506,
+      "inflacao": 0.2493,
+      "dolar": 0.1539,
+      "bolsa": 0.1496
+    },
+    "divida_tecnica": 17.5,
+    "incidentes_abertos": 0,
+    "credibilidade": 0.797,
+    "confianca_media": 1.0,
+    "caixa_gestora": 2077180.79
+  }
+}

@@ -9,9 +9,9 @@
     "modo": "diario",
     "inicio": "2026-08-18"
   },
-  "data_referencia": "2026-12-15",
-  "proximo_dia_util": "2026-12-16",
-  "proximo_fechamento_em": "2026-12-17",
+  "data_referencia": "2026-12-16",
+  "proximo_dia_util": "2026-12-17",
+  "proximo_fechamento_em": "2026-12-18",
   "feriados": [
     "2026-01-01",
     "2026-02-16",
@@ -44,25 +44,25 @@
     "2027-12-25",
     "2027-12-31"
   ],
-  "gerado_em": "2026-12-16T20:14:06+00:00",
+  "gerado_em": "2026-12-17T17:10:40+00:00",
   "resumo": {
-    "cota": 1.045187,
-    "pl": 326339899.16,
-    "retorno_dia": -0.0008544836888800811,
-    "retorno_mes": 0.003370220629222098,
-    "cdi_mes": 0.010719827676793692,
-    "retorno_total": 0.045187293722746213,
-    "cdi_total": 0.042166946212183865,
-    "fluxo_dia": -443248.94,
-    "incidentes_abertos": 2,
-    "credibilidade": 0.756,
-    "confianca_media": 0.69,
-    "divida_tecnica": 18.25,
-    "caixa_gestora": 2075924.2,
-    "alertas": 6
+    "cota": 1.045678,
+    "pl": 325758457.03,
+    "retorno_dia": 0.00046967993568047817,
+    "retorno_mes": 0.0029961694185913768,
+    "cdi_mes": 0.010719824032724201,
+    "retorno_total": 0.045678197223635975,
+    "cdi_total": 0.04269624196082611,
+    "fluxo_dia": -734717.43,
+    "incidentes_abertos": 0,
+    "credibilidade": 0.797,
+    "confianca_media": 1.0,
+    "divida_tecnica": 17.5,
+    "caixa_gestora": 2077180.79,
+    "alertas": 0
   },
   "extracao": {
-    "divida_tecnica": 18.25,
+    "divida_tecnica": 17.5,
     "equipe": 3,
     "orcamento_dia": 1200.0,
     "fontes": [
@@ -78,13 +78,13 @@
         "real": "ok",
         "erro_real": null,
         "liberado_ate": {
-          "cdi": "2026-12-09",
-          "selic": "2026-12-09",
-          "dolar": "2026-12-09",
-          "ipca": "2026-10-01"
+          "cdi": "2026-12-16",
+          "selic": "2026-12-16",
+          "dolar": "2026-12-16",
+          "ipca": "2026-11-01"
         },
         "alternativa_ligada": false,
-        "incidente": "INC-0025"
+        "incidente": null
       },
       {
         "id": "bcb_ptax",
@@ -95,7 +95,7 @@
         "real": "ok",
         "erro_real": null,
         "liberado_ate": {
-          "dolar_ptax": "2026-12-15"
+          "dolar_ptax": "2026-12-16"
         },
         "alternativa_ligada": false,
         "incidente": null
@@ -125,7 +125,7 @@
         "real": "ok",
         "erro_real": null,
         "liberado_ate": {
-          "tesouro": "2026-12-14"
+          "tesouro": "2026-12-16"
         },
         "alternativa_ligada": false,
         "incidente": null
@@ -140,11 +140,11 @@
         "real": "ok",
         "erro_real": null,
         "liberado_ate": {
-          "ibov": "2026-12-09",
-          "bova11": "2026-12-09"
+          "ibov": "2026-12-16",
+          "bova11": "2026-12-16"
         },
-        "alternativa_ligada": true,
-        "incidente": "INC-0026"
+        "alternativa_ligada": false,
+        "incidente": null
       },
       {
         "id": "b3",
@@ -155,7 +155,7 @@
         "real": "ok",
         "erro_real": null,
         "liberado_ate": {
-          "bova11_b3": "2026-12-15"
+          "bova11_b3": "2026-12-16"
         },
         "alternativa_ligada": false,
         "incidente": null
@@ -167,36 +167,31 @@
         "fonte": "yahoo",
         "tipo": "falha_real",
         "aberto_em": "2026-12-10",
-        "estado": "aberto",
-        "dias": 3,
+        "estado": "resolvido",
+        "dias": 4,
         "acao": "fonte_alternativa",
         "detalhe": "série bova11 parada em 2026-12-09 (esperado 2026-12-10)",
-        "resolvido_em": null,
+        "resolvido_em": "2026-12-16",
         "historico": [
-          "2026-12-11: ação → fonte_alternativa"
+          "2026-12-11: ação → fonte_alternativa",
+          "2026-12-16: resolvido (fonte_alternativa)"
         ],
-        "issue": {
-          "numero": 47,
-          "url": "https://github.com/GloedenJoao/profissional/issues/47",
-          "estado": "open"
-        }
+        "issue": null
       },
       {
         "id": "INC-0025",
         "fonte": "bcb_sgs",
         "tipo": "falha_real",
         "aberto_em": "2026-12-10",
-        "estado": "aberto",
-        "dias": 3,
+        "estado": "resolvido",
+        "dias": 4,
         "acao": "corrigir_conector",
         "detalhe": "série cdi parada em 2026-12-09 (esperado 2026-12-10)",
-        "resolvido_em": null,
-        "historico": [],
-        "issue": {
-          "numero": 46,
-          "url": "https://github.com/GloedenJoao/profissional/issues/46",
-          "estado": "open"
-        }
+        "resolvido_em": "2026-12-16",
+        "historico": [
+          "2026-12-16: resolvido (corrigir_conector)"
+        ],
+        "issue": null
       },
       {
         "id": "INC-0024",
@@ -292,17 +287,6 @@
       }
     ],
     "disponibilidade": [
-      {
-        "data": "2026-11-17",
-        "fontes": {
-          "bcb_sgs": "ok",
-          "bcb_ptax": "ok",
-          "bcb_focus": "ok",
-          "tesouro": "ok",
-          "yahoo": "ok",
-          "b3": "ok"
-        }
-      },
       {
         "data": "2026-11-18",
         "fontes": {
@@ -511,54 +495,65 @@
           "yahoo": "falha_real",
           "b3": "ok"
         }
+      },
+      {
+        "data": "2026-12-16",
+        "fontes": {
+          "bcb_sgs": "ok",
+          "bcb_ptax": "ok",
+          "bcb_focus": "ok",
+          "tesouro": "ok",
+          "yahoo": "ok",
+          "b3": "ok"
+        }
       }
     ]
   },
   "dashboards": {
-    "credibilidade": 0.756,
-    "confianca_media": 0.69,
+    "credibilidade": 0.797,
+    "confianca_media": 1.0,
     "indicadores": [
       {
         "id": "cdi",
         "nome": "CDI (% a.a.)",
-        "data_ref": "2026-12-09",
-        "defasagem": 4,
+        "data_ref": "2026-12-16",
+        "defasagem": 0,
         "via": "principal",
-        "estrategia": "estimar",
+        "estrategia": null,
         "valor": 13.65,
-        "confianca": 0.6,
+        "confianca": 1.0,
         "valor_anterior": 13.65
       },
       {
         "id": "selic",
         "nome": "Selic meta (% a.a.)",
-        "data_ref": "2026-12-09",
-        "defasagem": 4,
+        "data_ref": "2026-12-16",
+        "defasagem": 0,
         "via": "principal",
-        "estrategia": "usar_ontem",
+        "estrategia": null,
         "valor": 13.75,
-        "confianca": 0.2,
+        "confianca": 1.0,
         "valor_anterior": 13.75
       },
       {
         "id": "dolar",
         "nome": "Dólar PTAX (R$)",
-        "data_ref": "2026-12-09",
-        "defasagem": 4,
+        "data_ref": "2026-12-16",
+        "defasagem": 0,
         "via": "principal",
-        "estrategia": "suspender",
-        "valor": null,
-        "confianca": 0.0,
+        "estrategia": null,
+        "valor": 5.7691,
+        "confianca": 1.0,
         "valor_anterior": null
       },
       {
         "id": "ipca_12m",
         "nome": "IPCA 12 meses (%)",
-        "data_ref": "2026-10-01",
+        "data_ref": "2026-11-01",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
-        "valor": 4.63,
+        "valor": 4.82,
         "confianca": 1.0,
         "valor_anterior": 4.63
       },
@@ -587,70 +582,49 @@
       {
         "id": "ibov",
         "nome": "Ibovespa (pts)",
-        "data_ref": "2026-12-09",
-        "defasagem": 4,
+        "data_ref": "2026-12-16",
+        "defasagem": 0,
         "via": "principal",
-        "estrategia": "usar_ontem",
-        "valor": 168112.0,
-        "confianca": 0.2,
+        "estrategia": null,
+        "valor": 163610.0,
+        "confianca": 1.0,
         "valor_anterior": 168112.0
       },
       {
         "id": "bova11",
         "nome": "BOVA11 (R$)",
-        "data_ref": "2026-12-15",
+        "data_ref": "2026-12-16",
         "defasagem": 0,
-        "via": "alternativa",
+        "via": "principal",
         "estrategia": null,
-        "valor": 160.3,
-        "confianca": 0.9,
-        "valor_anterior": 161.5
+        "valor": 161.05,
+        "confianca": 1.0,
+        "valor_anterior": 160.3
       },
       {
         "id": "taxa_pre",
         "nome": "Tesouro Prefixado (% a.a.)",
-        "data_ref": "2026-12-14",
+        "data_ref": "2026-12-16",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
-        "valor": 13.83,
+        "valor": 13.71,
         "confianca": 1.0,
         "valor_anterior": 13.83
       },
       {
         "id": "taxa_ipca",
         "nome": "Tesouro IPCA+ (% a.a. real)",
-        "data_ref": "2026-12-14",
+        "data_ref": "2026-12-16",
         "defasagem": 0,
         "via": "principal",
         "estrategia": null,
-        "valor": 7.49,
+        "valor": 7.52,
         "confianca": 1.0,
-        "valor_anterior": 7.46
+        "valor_anterior": 7.49
       }
     ],
-    "estimativas_pendentes": [
-      {
-        "indicador": "cdi",
-        "data": "2026-12-10",
-        "valor": 13.65
-      },
-      {
-        "indicador": "cdi",
-        "data": "2026-12-11",
-        "valor": 13.65
-      },
-      {
-        "indicador": "cdi",
-        "data": "2026-12-14",
-        "valor": 13.65
-      },
-      {
-        "indicador": "cdi",
-        "data": "2026-12-15",
-        "valor": 13.65
-      }
-    ],
+    "estimativas_pendentes": [],
     "estrategia_padrao": "usar_ontem"
   },
   "executivos": {
@@ -662,11 +636,11 @@
       "bolsa": 0.15
     },
     "pesos": {
-      "caixa": 0.2982628380820995,
-      "prefixado": 0.1498324969883553,
-      "inflacao": 0.24917178537872306,
-      "dolar": 0.1540912529978321,
-      "bolsa": 0.14864162655298996
+      "caixa": 0.29665177657345915,
+      "prefixado": 0.15057746397708202,
+      "inflacao": 0.24927299876375672,
+      "dolar": 0.1538941306246766,
+      "bolsa": 0.1496036300610256
     },
     "limites": {
       "caixa": [
@@ -690,9 +664,7 @@
         0.3
       ]
     },
-    "congelados": [
-      "dolar"
-    ],
+    "congelados": [],
     "dias_sem_decisao": 0,
     "ultima_decisao": "2026-12-14",
     "decisoes_recentes": [
@@ -748,92 +720,35 @@
       }
     ],
     "gestora": {
-      "caixa": 2075924.2,
-      "receita_dia": 12968.1,
+      "caixa": 2077180.79,
+      "receita_dia": 12956.59,
       "custo_dia": 11700.0
     }
   },
-  "alertas": [
-    {
-      "chave": "DEFAS-cdi",
-      "titulo": "Painel: CDI (% a.a.) defasado",
-      "area": "dashboards",
-      "sev": "media",
-      "aberto_em": "2026-12-14",
-      "detalhe": "4 dias úteis de defasagem; estratégia `estimar`",
-      "issue": {
-        "numero": 24,
-        "url": "https://github.com/GloedenJoao/profissional/issues/24",
-        "estado": "open"
-      }
-    },
-    {
-      "chave": "DEFAS-dolar",
-      "titulo": "Painel: Dólar PTAX (R$) defasado",
-      "area": "dashboards",
-      "sev": "media",
-      "aberto_em": "2026-12-14",
-      "detalhe": "4 dias úteis de defasagem; estratégia `suspender`",
-      "issue": {
-        "numero": 25,
-        "url": "https://github.com/GloedenJoao/profissional/issues/25",
-        "estado": "open"
-      }
-    },
-    {
-      "chave": "DEFAS-ibov",
-      "titulo": "Painel: Ibovespa (pts) defasado",
-      "area": "dashboards",
-      "sev": "media",
-      "aberto_em": "2026-12-14",
-      "detalhe": "4 dias úteis de defasagem; estratégia `usar_ontem`",
-      "issue": {
-        "numero": 21,
-        "url": "https://github.com/GloedenJoao/profissional/issues/21",
-        "estado": "open"
-      }
-    },
-    {
-      "chave": "DEFAS-selic",
-      "titulo": "Painel: Selic meta (% a.a.) defasado",
-      "area": "dashboards",
-      "sev": "media",
-      "aberto_em": "2026-12-14",
-      "detalhe": "4 dias úteis de defasagem; estratégia `usar_ontem`",
-      "issue": {
-        "numero": 26,
-        "url": "https://github.com/GloedenJoao/profissional/issues/26",
-        "estado": "open"
-      }
-    },
-    {
-      "chave": "INC-0025",
-      "titulo": "INC-0025 · BCB · SGS: o conector falhou de verdade nesta extração",
-      "area": "extracao",
-      "sev": "alta",
-      "aberto_em": "2026-12-10",
-      "detalhe": "dia 3, ação `corrigir_conector`",
-      "issue": {
-        "numero": 46,
-        "url": "https://github.com/GloedenJoao/profissional/issues/46",
-        "estado": "open"
-      }
-    },
-    {
-      "chave": "INC-0026",
-      "titulo": "INC-0026 · Yahoo Finance: o conector falhou de verdade nesta extração",
-      "area": "extracao",
-      "sev": "alta",
-      "aberto_em": "2026-12-10",
-      "detalhe": "dia 3, ação `fonte_alternativa`",
-      "issue": {
-        "numero": 47,
-        "url": "https://github.com/GloedenJoao/profissional/issues/47",
-        "estado": "open"
-      }
-    }
-  ],
+  "alertas": [],
   "dias": [
+    {
+      "data": "2026-12-16",
+      "eventos": [
+        {
+          "area": "extracao",
+          "tipo": "resolvido",
+          "texto": "INC-0025 resolvido: BCB · SGS voltou após 4 dia(s) (corrigir_conector)",
+          "chave": "INC-0025"
+        },
+        {
+          "area": "extracao",
+          "tipo": "resolvido",
+          "texto": "INC-0026 resolvido: Yahoo Finance voltou após 4 dia(s) (fonte_alternativa)",
+          "chave": "INC-0026"
+        }
+      ],
+      "decisao": {
+        "existe": true,
+        "autor": "times",
+        "intervencao": false
+      }
+    },
     {
       "data": "2026-12-15",
       "eventos": [],
@@ -1081,22 +996,6 @@
         "autor": "times",
         "intervencao": false
       }
-    },
-    {
-      "data": "2026-11-25",
-      "eventos": [
-        {
-          "area": "extracao",
-          "tipo": "resolvido",
-          "texto": "INC-0020 resolvido: Tesouro Direto (CSV) voltou após 2 dia(s) (corrigir_conector)",
-          "chave": "INC-0020"
-        }
-      ],
-      "decisao": {
-        "existe": true,
-        "autor": "times",
-        "intervencao": false
-      }
     }
   ],
   "ata": [
@@ -1113,7 +1012,7 @@
       "area": "extracao",
       "quem": "Téo",
       "papel": "engenheiro de plantão",
-      "texto": "INC-0025 · BCB · SGS (aberto há 2 dias): seguimos com `corrigir_conector`.",
+      "texto": "INC-0025 · BCB · SGS (aberto há 3 dias): seguimos com `corrigir_conector`.",
       "tipo": "fala"
     },
     {
@@ -1121,55 +1020,39 @@
       "area": "extracao",
       "quem": "Bia",
       "papel": "líder de Extração",
-      "texto": "INC-0026 · Yahoo Finance (aberto há 2 dias): seguimos com `fonte_alternativa`.",
+      "texto": "INC-0026 · Yahoo Finance (aberto há 3 dias): seguimos com `fonte_alternativa`.",
       "tipo": "fala"
+    },
+    {
+      "hora": "08:40",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0025 resolvido: BCB · SGS voltou após 4 dia(s) (corrigir_conector)",
+      "tipo": "evento"
+    },
+    {
+      "hora": "08:42",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0026 resolvido: Yahoo Finance voltou após 4 dia(s) (fonte_alternativa)",
+      "tipo": "evento"
     },
     {
       "hora": "09:00",
       "area": "dashboards",
       "quem": "Caio",
       "papel": "líder de Dashboards",
-      "texto": "Faltam dados novos para: CDI (% a.a.), Selic meta (% a.a.), Dólar PTAX (R$), Ibovespa (pts). Credibilidade em 76%.",
+      "texto": "Todos os números chegaram em dia. Credibilidade dos painéis em 76%. Publicando.",
       "tipo": "fala"
-    },
-    {
-      "hora": "09:02",
-      "area": "dashboards",
-      "quem": "Lia",
-      "papel": "analista de dados",
-      "texto": "CDI (% a.a.) (4 dia(s) atrasado): `estimar` — o CDI acompanha a Selic, dá para estimar com folga.",
-      "tipo": "decisao"
-    },
-    {
-      "hora": "09:04",
-      "area": "dashboards",
-      "quem": "Caio",
-      "papel": "líder de Dashboards",
-      "texto": "Selic meta (% a.a.) (4 dia(s) atrasado): `usar_ontem` — número que muda devagar; repetir o último é seguro.",
-      "tipo": "decisao"
-    },
-    {
-      "hora": "09:06",
-      "area": "dashboards",
-      "quem": "Caio",
-      "papel": "líder de Dashboards",
-      "texto": "Dólar PTAX (R$) (4 dia(s) atrasado): `suspender` — 4 dias sem dado: prefiro não publicar a induzir o comitê ao erro.",
-      "tipo": "decisao"
-    },
-    {
-      "hora": "09:08",
-      "area": "dashboards",
-      "quem": "Caio",
-      "papel": "líder de Dashboards",
-      "texto": "Ibovespa (pts) (4 dia(s) atrasado): `usar_ontem` — errei a estimativa disso há pouco, vou de último valor.",
-      "tipo": "decisao"
     },
     {
       "hora": "10:00",
       "area": "executivos",
       "quem": "Helena",
       "papel": "CEO",
-      "texto": "Bom dia. Fundo -0,73% contra o CDI em 21 dias, caixa da gestora R$ 2.074.656, credibilidade dos painéis 76%.",
+      "texto": "Bom dia. Fundo -0,77% contra o CDI em 21 dias, caixa da gestora R$ 2.075.924, credibilidade dos painéis 80%.",
       "tipo": "fala"
     },
     {
@@ -1177,19 +1060,11 @@
       "area": "executivos",
       "quem": "Rafael",
       "papel": "CIO",
-      "texto": "No painel de hoje: BOVA11 160,30 (-0,74%) [confiança 90%]; Tesouro Prefixado 13,83 (+0,00%); Tesouro IPCA+ 7,49 (+0,40%).",
+      "texto": "No painel de hoje: Dólar PTAX 5,77; BOVA11 161,05 (+0,47%); Tesouro Prefixado 13,71 (-0,87%); Tesouro IPCA+ 7,52 (+0,40%).",
       "tipo": "fala"
     },
     {
       "hora": "10:04",
-      "area": "executivos",
-      "quem": "Marta",
-      "papel": "Risco",
-      "texto": "Sem número confiável para Dólar: esses ficam como estão.",
-      "tipo": "fala"
-    },
-    {
-      "hora": "10:06",
       "area": "executivos",
       "quem": "Rafael",
       "papel": "CIO",
@@ -1201,7 +1076,7 @@
       "area": "fundo",
       "quem": "Administrador",
       "papel": "fechamento do fundo",
-      "texto": "Fechamento: cota 1,045187 (-0,09% no dia), PL R$ 326,3 mi, fluxo de cotistas R$ -443 mil. Caixa da gestora R$ 2,08 mi.",
+      "texto": "Fechamento: cota 1,045678 (+0,05% no dia), PL R$ 325,8 mi, fluxo de cotistas R$ -735 mil. Caixa da gestora R$ 2,08 mi.",
       "tipo": "fechamento"
     }
   ],
@@ -1286,7 +1161,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "historico": [
     {
@@ -2827,6 +2703,25 @@
         "dolar": 0.1541,
         "bolsa": 0.1486
       }
+    },
+    {
+      "data": "2026-12-16",
+      "cota": 1.0456782,
+      "bench": 1.04269624,
+      "pl": 325758457.03,
+      "fluxo": -734717.43,
+      "divida_tecnica": 17.5,
+      "credibilidade": 0.797,
+      "confianca_media": 1.0,
+      "incidentes_abertos": 0.0,
+      "caixa_gestora": 2077180.79,
+      "pesos": {
+        "caixa": 0.2967,
+        "prefixado": 0.1506,
+        "inflacao": 0.2493,
+        "dolar": 0.1539,
+        "bolsa": 0.1496
+      }
     }
   ],
   "nomes": {
@@ -2858,48 +2753,15 @@
   "processos": {
     "issues_abertas": [
       {
-        "numero": 21,
-        "titulo": "Painel: Ibovespa (pts) defasado",
-        "url": "https://github.com/GloedenJoao/profissional/issues/21",
+        "numero": 47,
+        "titulo": "INC-0026 · Yahoo Finance: o conector falhou de verdade nesta extração",
+        "url": "https://github.com/GloedenJoao/profissional/issues/47",
         "rotulos": [
           "simulacao",
-          "area:dashboards",
-          "sev:media"
+          "area:extracao",
+          "sev:alta"
         ],
-        "criada_em": "2026-10-08T17:51:36Z"
-      },
-      {
-        "numero": 24,
-        "titulo": "Painel: CDI (% a.a.) defasado",
-        "url": "https://github.com/GloedenJoao/profissional/issues/24",
-        "rotulos": [
-          "simulacao",
-          "area:dashboards",
-          "sev:media"
-        ],
-        "criada_em": "2026-10-12T20:15:32Z"
-      },
-      {
-        "numero": 25,
-        "titulo": "Painel: Dólar PTAX (R$) defasado",
-        "url": "https://github.com/GloedenJoao/profissional/issues/25",
-        "rotulos": [
-          "simulacao",
-          "area:dashboards",
-          "sev:media"
-        ],
-        "criada_em": "2026-10-12T20:15:32Z"
-      },
-      {
-        "numero": 26,
-        "titulo": "Painel: Selic meta (% a.a.) defasado",
-        "url": "https://github.com/GloedenJoao/profissional/issues/26",
-        "rotulos": [
-          "simulacao",
-          "area:dashboards",
-          "sev:media"
-        ],
-        "criada_em": "2026-10-12T20:15:33Z"
+        "criada_em": "2026-12-11T04:19:27Z"
       },
       {
         "numero": 46,
@@ -2913,15 +2775,15 @@
         "criada_em": "2026-12-11T04:19:26Z"
       },
       {
-        "numero": 47,
-        "titulo": "INC-0026 · Yahoo Finance: o conector falhou de verdade nesta extração",
-        "url": "https://github.com/GloedenJoao/profissional/issues/47",
+        "numero": 26,
+        "titulo": "Painel: Selic meta (% a.a.) defasado",
+        "url": "https://github.com/GloedenJoao/profissional/issues/26",
         "rotulos": [
           "simulacao",
-          "area:extracao",
-          "sev:alta"
+          "area:dashboards",
+          "sev:media"
         ],
-        "criada_em": "2026-12-11T04:19:27Z"
+        "criada_em": "2026-10-12T20:15:33Z"
       }
     ],
     "controle": null,
@@ -2929,43 +2791,29 @@
   },
   "status_areas": {
     "extracao": {
-      "nivel": "ruim",
-      "texto": "2 incidente(s) aberto(s), 2 grave(s)"
+      "nivel": "ok",
+      "texto": "todas as fontes no ar · dívida técnica 18/100"
     },
     "dashboards": {
-      "nivel": "ruim",
-      "texto": "credibilidade 76% · sem número: dolar"
+      "nivel": "aviso",
+      "texto": "credibilidade 80%"
     },
     "executivos": {
-      "nivel": "aviso",
-      "texto": "congelados: dolar"
+      "nivel": "ok",
+      "texto": "último ajuste do comitê em 14/12/2026"
     },
     "fundo": {
       "nivel": "aviso",
-      "texto": "abaixo do CDI · 21d +0,34% vs CDI +1,07%"
+      "texto": "abaixo do CDI · 21d +0,30% vs CDI +1,07%"
     }
   },
   "decisao_proxima": {
-    "data": "2026-12-16",
-    "caminho": "empresa/decisoes/2026-12-16.json",
+    "data": "2026-12-17",
+    "caminho": "empresa/decisoes/2026-12-17.json",
     "existe": false,
     "modelo": {
-      "data": "2026-12-16",
+      "data": "2026-12-17",
       "autor": "conselho",
-      "extracao": {
-        "acoes": {
-          "INC-0026": "fonte_alternativa",
-          "INC-0025": "corrigir_conector"
-        }
-      },
-      "dashboards": {
-        "estrategias": {
-          "cdi": "estimar",
-          "selic": "usar_ontem",
-          "dolar": "suspender",
-          "ibov": "usar_ontem"
-        }
-      },
       "executivos": {
         "alocacao": {
           "caixa": 0.3,
@@ -2980,94 +2828,9 @@
       },
       "observacoes": ""
     },
-    "link_criar": "https://github.com/GloedenJoao/profissional/new/main/empresa/decisoes?filename=2026-12-16.json&value=%7B%0A%20%20%22data%22%3A%20%222026-12-16%22%2C%0A%20%20%22autor%22%3A%20%22conselho%22%2C%0A%20%20%22extracao%22%3A%20%7B%0A%20%20%20%20%22acoes%22%3A%20%7B%0A%20%20%20%20%20%20%22INC-0026%22%3A%20%22fonte_alternativa%22%2C%0A%20%20%20%20%20%20%22INC-0025%22%3A%20%22corrigir_conector%22%0A%20%20%20%20%7D%0A%20%20%7D%2C%0A%20%20%22dashboards%22%3A%20%7B%0A%20%20%20%20%22estrategias%22%3A%20%7B%0A%20%20%20%20%20%20%22cdi%22%3A%20%22estimar%22%2C%0A%20%20%20%20%20%20%22selic%22%3A%20%22usar_ontem%22%2C%0A%20%20%20%20%20%20%22dolar%22%3A%20%22suspender%22%2C%0A%20%20%20%20%20%20%22ibov%22%3A%20%22usar_ontem%22%0A%20%20%20%20%7D%0A%20%20%7D%2C%0A%20%20%22executivos%22%3A%20%7B%0A%20%20%20%20%22alocacao%22%3A%20%7B%0A%20%20%20%20%20%20%22caixa%22%3A%200.3%2C%0A%20%20%20%20%20%20%22prefixado%22%3A%200.15%2C%0A%20%20%20%20%20%20%22inflacao%22%3A%200.25%2C%0A%20%20%20%20%20%20%22dolar%22%3A%200.15%2C%0A%20%20%20%20%20%20%22bolsa%22%3A%200.15%0A%20%20%20%20%7D%2C%0A%20%20%20%20%22equipe_extracao%22%3A%203%2C%0A%20%20%20%20%22orcamento_extracao_dia%22%3A%201200.0%2C%0A%20%20%20%20%22justificativa%22%3A%20%22%22%0A%20%20%7D%2C%0A%20%20%22observacoes%22%3A%20%22%22%0A%7D%0A",
-    "link_ver": "https://github.com/GloedenJoao/profissional/blob/main/empresa/decisoes/2026-12-16.json",
+    "link_criar": "https://github.com/GloedenJoao/profissional/new/main/empresa/decisoes?filename=2026-12-17.json&value=%7B%0A%20%20%22data%22%3A%20%222026-12-17%22%2C%0A%20%20%22autor%22%3A%20%22conselho%22%2C%0A%20%20%22executivos%22%3A%20%7B%0A%20%20%20%20%22alocacao%22%3A%20%7B%0A%20%20%20%20%20%20%22caixa%22%3A%200.3%2C%0A%20%20%20%20%20%20%22prefixado%22%3A%200.15%2C%0A%20%20%20%20%20%20%22inflacao%22%3A%200.25%2C%0A%20%20%20%20%20%20%22dolar%22%3A%200.15%2C%0A%20%20%20%20%20%20%22bolsa%22%3A%200.15%0A%20%20%20%20%7D%2C%0A%20%20%20%20%22equipe_extracao%22%3A%203%2C%0A%20%20%20%20%22orcamento_extracao_dia%22%3A%201200.0%2C%0A%20%20%20%20%22justificativa%22%3A%20%22%22%0A%20%20%7D%2C%0A%20%20%22observacoes%22%3A%20%22%22%0A%7D%0A",
+    "link_ver": "https://github.com/GloedenJoao/profissional/blob/main/empresa/decisoes/2026-12-17.json",
     "link_pasta": "https://github.com/GloedenJoao/profissional/tree/main/empresa/decisoes"
   },
-  "tarefas": [
-    {
-      "id": "INC-0025",
-      "area": "extracao",
-      "nivel": "ruim",
-      "titulo": "INC-0025 · BCB · SGS: o conector falhou de verdade nesta extração",
-      "detalhe": "dia 3, ação `corrigir_conector`",
-      "link": "https://github.com/GloedenJoao/profissional/issues/46",
-      "acao": "Ver alerta",
-      "issue": {
-        "numero": 46,
-        "url": "https://github.com/GloedenJoao/profissional/issues/46",
-        "estado": "open"
-      }
-    },
-    {
-      "id": "INC-0026",
-      "area": "extracao",
-      "nivel": "ruim",
-      "titulo": "INC-0026 · Yahoo Finance: o conector falhou de verdade nesta extração",
-      "detalhe": "dia 3, ação `fonte_alternativa`",
-      "link": "https://github.com/GloedenJoao/profissional/issues/47",
-      "acao": "Ver alerta",
-      "issue": {
-        "numero": 47,
-        "url": "https://github.com/GloedenJoao/profissional/issues/47",
-        "estado": "open"
-      }
-    },
-    {
-      "id": "DEFAS-cdi",
-      "area": "dashboards",
-      "nivel": "aviso",
-      "titulo": "Painel: CDI (% a.a.) defasado",
-      "detalhe": "4 dias úteis de defasagem; estratégia `estimar`",
-      "link": "https://github.com/GloedenJoao/profissional/issues/24",
-      "acao": "Ver alerta",
-      "issue": {
-        "numero": 24,
-        "url": "https://github.com/GloedenJoao/profissional/issues/24",
-        "estado": "open"
-      }
-    },
-    {
-      "id": "DEFAS-dolar",
-      "area": "dashboards",
-      "nivel": "aviso",
-      "titulo": "Painel: Dólar PTAX (R$) defasado",
-      "detalhe": "4 dias úteis de defasagem; estratégia `suspender`",
-      "link": "https://github.com/GloedenJoao/profissional/issues/25",
-      "acao": "Ver alerta",
-      "issue": {
-        "numero": 25,
-        "url": "https://github.com/GloedenJoao/profissional/issues/25",
-        "estado": "open"
-      }
-    },
-    {
-      "id": "DEFAS-ibov",
-      "area": "dashboards",
-      "nivel": "aviso",
-      "titulo": "Painel: Ibovespa (pts) defasado",
-      "detalhe": "4 dias úteis de defasagem; estratégia `usar_ontem`",
-      "link": "https://github.com/GloedenJoao/profissional/issues/21",
-      "acao": "Ver alerta",
-      "issue": {
-        "numero": 21,
-        "url": "https://github.com/GloedenJoao/profissional/issues/21",
-        "estado": "open"
-      }
-    },
-    {
-      "id": "DEFAS-selic",
-      "area": "dashboards",
-      "nivel": "aviso",
-      "titulo": "Painel: Selic meta (% a.a.) defasado",
-      "detalhe": "4 dias úteis de defasagem; estratégia `usar_ontem`",
-      "link": "https://github.com/GloedenJoao/profissional/issues/26",
-      "acao": "Ver alerta",
-      "issue": {
-        "numero": 26,
-        "url": "https://github.com/GloedenJoao/profissional/issues/26",
-        "estado": "open"
-      }
-    }
-  ]
+  "tarefas": []
 }
