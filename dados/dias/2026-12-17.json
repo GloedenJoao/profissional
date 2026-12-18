@@ -1,0 +1,119 @@
+{
+  "data": "2026-12-17",
+  "decisao": {
+    "existe": true,
+    "autor": "times",
+    "intervencao": false
+  },
+  "decisoes": {
+    "extracao": {},
+    "dashboards": {
+      "focus_selic": "usar_ontem"
+    },
+    "executivos": {}
+  },
+  "ata": [
+    {
+      "hora": "08:00",
+      "area": "extracao",
+      "quem": "Bia",
+      "papel": "líder de Extração",
+      "texto": "Bom dia! Nenhum incidente aberto. Dívida técnica 18/100, equipe de 3. Seguimos monitorando.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:40",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0027: falha real em BCB · Focus (Olinda)",
+      "tipo": "alerta"
+    },
+    {
+      "hora": "09:00",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Faltam dados novos para: Focus Selic fim do ano (%). Credibilidade em 80%.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "09:02",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Focus Selic fim do ano (%) (1 dia(s) atrasado): `usar_ontem` — número que muda devagar; repetir o último é seguro.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "10:00",
+      "area": "executivos",
+      "quem": "Helena",
+      "papel": "CEO",
+      "texto": "Bom dia. Fundo -0,78% contra o CDI em 21 dias, caixa da gestora R$ 2.077.181, credibilidade dos painéis 80%.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:02",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "No painel de hoje: Dólar PTAX 5,73 (-0,75%); BOVA11 162,69 (+1,02%); Tesouro Prefixado 13,66 (-0,36%); Tesouro IPCA+ 7,46 (-0,80%).",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:04",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Sem pauta extraordinária: mantemos o alvo até o comitê de segunda.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "18:00",
+      "area": "fundo",
+      "quem": "Administrador",
+      "papel": "fechamento do fundo",
+      "texto": "Fechamento: cota 1,047751 (+0,20% no dia), PL R$ 326,0 mi, fluxo de cotistas R$ -406 mil. Caixa da gestora R$ 2,08 mi.",
+      "tipo": "fechamento"
+    }
+  ],
+  "eventos": [
+    {
+      "area": "extracao",
+      "tipo": "aberto",
+      "texto": "INC-0027: falha real em BCB · Focus (Olinda)",
+      "chave": "INC-0027"
+    }
+  ],
+  "incidentes_do_dia": [
+    {
+      "id": "INC-0027",
+      "fonte": "bcb_focus",
+      "tipo": "falha_real"
+    }
+  ],
+  "alertas_abertos": [
+    "INC-0027"
+  ],
+  "alertas_fechados": [],
+  "resumo": {
+    "cota": 1.04775118,
+    "pl": 325997928.82,
+    "bench": 1.04322581,
+    "retorno_dia": 0.001982,
+    "fluxo": -406320.2,
+    "pesos": {
+      "caixa": 0.2953,
+      "prefixado": 0.1507,
+      "inflacao": 0.2504,
+      "dolar": 0.1526,
+      "bolsa": 0.151
+    },
+    "divida_tecnica": 17.45,
+    "incidentes_abertos": 1,
+    "credibilidade": 0.798,
+    "confianca_media": 0.98,
+    "caixa_gestora": 2078433.85
+  }
+}

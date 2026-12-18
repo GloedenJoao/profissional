@@ -1,48 +1,29 @@
 {
-  "data_ref": "2026-12-16",
-  "issues": {},
+  "data_ref": "2026-12-17",
+  "issues": {
+    "INC-0027": {
+      "numero": 48,
+      "url": "https://github.com/GloedenJoao/profissional/issues/48",
+      "estado": "open"
+    }
+  },
   "abertas": [
     {
-      "numero": 47,
-      "titulo": "INC-0026 · Yahoo Finance: o conector falhou de verdade nesta extração",
-      "url": "https://github.com/GloedenJoao/profissional/issues/47",
+      "numero": 48,
+      "titulo": "INC-0027 · BCB · Focus (Olinda): o conector falhou de verdade nesta extração",
+      "url": "https://github.com/GloedenJoao/profissional/issues/48",
       "rotulos": [
-        "simulacao",
         "area:extracao",
-        "sev:alta"
+        "sev:alta",
+        "simulacao"
       ],
-      "criada_em": "2026-12-11T04:19:27Z"
-    },
-    {
-      "numero": 46,
-      "titulo": "INC-0025 · BCB · SGS: o conector falhou de verdade nesta extração",
-      "url": "https://github.com/GloedenJoao/profissional/issues/46",
-      "rotulos": [
-        "simulacao",
-        "area:extracao",
-        "sev:alta"
-      ],
-      "criada_em": "2026-12-11T04:19:26Z"
-    },
-    {
-      "numero": 26,
-      "titulo": "Painel: Selic meta (% a.a.) defasado",
-      "url": "https://github.com/GloedenJoao/profissional/issues/26",
-      "rotulos": [
-        "simulacao",
-        "area:dashboards",
-        "sev:media"
-      ],
-      "criada_em": "2026-10-12T20:15:33Z"
+      "criada_em": "2026-12-18T16:43:51Z"
     }
   ],
-  "detalhes": {},
+  "detalhes": {
+    "INC-0027": "dia 0, ação `corrigir_conector`"
+  },
   "log": [
-    "fechada #21 DEFAS-ibov",
-    "fechada #24 DEFAS-cdi",
-    "fechada #25 DEFAS-dolar",
-    "fechada #26 DEFAS-selic",
-    "fechada #46 INC-0025",
-    "fechada #47 INC-0026"
+    "aberta #48 INC-0027"
   ]
 }
