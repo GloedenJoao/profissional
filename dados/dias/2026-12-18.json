@@ -1,0 +1,152 @@
+{
+  "data": "2026-12-18",
+  "decisao": {
+    "existe": true,
+    "autor": "times",
+    "intervencao": false
+  },
+  "decisoes": {
+    "extracao": {
+      "INC-0027": "corrigir_conector"
+    },
+    "dashboards": {
+      "focus_selic": "usar_ontem",
+      "ibov": "estimar",
+      "bova11": "estimar"
+    },
+    "executivos": {}
+  },
+  "ata": [
+    {
+      "hora": "08:00",
+      "area": "extracao",
+      "quem": "Bia",
+      "papel": "líder de Extração",
+      "texto": "Bom dia. Temos 1 incidente(s) aberto(s) e 3 pessoa(s) na equipe. Vamos priorizar.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:02",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0027 · BCB · Focus (Olinda) (o conector falhou de verdade nesta extração, aberto ontem): `corrigir_conector` — falha real no conector: só resolve mexendo no código.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "08:40",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0028: falha real em Yahoo Finance",
+      "tipo": "alerta"
+    },
+    {
+      "hora": "09:00",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Faltam dados novos para: Focus Selic fim do ano (%), Ibovespa (pts), BOVA11 (R$). Credibilidade em 80%.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "09:02",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Focus Selic fim do ano (%) (2 dia(s) atrasado): `usar_ontem` — número que muda devagar; repetir o último é seguro.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "09:04",
+      "area": "dashboards",
+      "quem": "Lia",
+      "papel": "analista de dados",
+      "texto": "Ibovespa (pts) (1 dia(s) atrasado): `estimar` — só um dia de atraso; estimo pela tendência da última semana.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "09:06",
+      "area": "dashboards",
+      "quem": "Lia",
+      "papel": "analista de dados",
+      "texto": "BOVA11 (R$) (1 dia(s) atrasado): `estimar` — só um dia de atraso; estimo pela tendência da última semana.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "10:00",
+      "area": "executivos",
+      "quem": "Helena",
+      "papel": "CEO",
+      "texto": "Bom dia. Fundo -0,72% contra o CDI em 21 dias, caixa da gestora R$ 2.078.434, credibilidade dos painéis 80%.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:02",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "No painel de hoje: Dólar PTAX 5,68 (-0,78%); BOVA11 162,64 (-0,03%) [confiança 60%]; Tesouro Prefixado 13,60 (-0,44%); Tesouro IPCA+ 7,42 (-0,54%).",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:04",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Sem pauta extraordinária: mantemos o alvo até o comitê de segunda.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "18:00",
+      "area": "fundo",
+      "quem": "Administrador",
+      "papel": "fechamento do fundo",
+      "texto": "Fechamento: cota 1,047441 (-0,03% no dia), PL R$ 325,7 mi, fluxo de cotistas R$ -214 mil. Caixa da gestora R$ 2,08 mi.",
+      "tipo": "fechamento"
+    }
+  ],
+  "eventos": [
+    {
+      "area": "extracao",
+      "tipo": "aberto",
+      "texto": "INC-0028: falha real em Yahoo Finance",
+      "chave": "INC-0028"
+    }
+  ],
+  "incidentes_do_dia": [
+    {
+      "id": "INC-0027",
+      "fonte": "bcb_focus",
+      "tipo": "falha_real"
+    },
+    {
+      "id": "INC-0028",
+      "fonte": "yahoo",
+      "tipo": "falha_real"
+    }
+  ],
+  "alertas_abertos": [
+    "INC-0028"
+  ],
+  "alertas_fechados": [],
+  "resumo": {
+    "cota": 1.04744053,
+    "pl": 325686888.36,
+    "bench": 1.04375564,
+    "retorno_dia": -0.000296,
+    "fluxo": -214385.3,
+    "pesos": {
+      "caixa": 0.295,
+      "prefixado": 0.1511,
+      "inflacao": 0.2515,
+      "dolar": 0.1516,
+      "bolsa": 0.1508
+    },
+    "divida_tecnica": 18.1,
+    "incidentes_abertos": 2,
+    "credibilidade": 0.797,
+    "confianca_media": 0.88,
+    "caixa_gestora": 2079666.95
+  }
+}

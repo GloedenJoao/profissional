@@ -1,9 +1,14 @@
 {
-  "data_ref": "2026-12-17",
+  "data_ref": "2026-12-18",
   "issues": {
     "INC-0027": {
       "numero": 48,
       "url": "https://github.com/GloedenJoao/profissional/issues/48",
+      "estado": "open"
+    },
+    "INC-0028": {
+      "numero": 49,
+      "url": "https://github.com/GloedenJoao/profissional/issues/49",
       "estado": "open"
     }
   },
@@ -13,17 +18,30 @@
       "titulo": "INC-0027 · BCB · Focus (Olinda): o conector falhou de verdade nesta extração",
       "url": "https://github.com/GloedenJoao/profissional/issues/48",
       "rotulos": [
+        "simulacao",
+        "area:extracao",
+        "sev:alta"
+      ],
+      "criada_em": "2026-12-18T16:43:51Z"
+    },
+    {
+      "numero": 49,
+      "titulo": "INC-0028 · Yahoo Finance: o conector falhou de verdade nesta extração",
+      "url": "https://github.com/GloedenJoao/profissional/issues/49",
+      "rotulos": [
         "area:extracao",
         "sev:alta",
         "simulacao"
       ],
-      "criada_em": "2026-12-18T16:43:51Z"
+      "criada_em": "2026-12-21T20:11:17Z"
     }
   ],
   "detalhes": {
-    "INC-0027": "dia 0, ação `corrigir_conector`"
+    "INC-0027": "dia 1, ação `corrigir_conector`",
+    "INC-0028": "dia 0, ação `corrigir_conector`"
   },
   "log": [
-    "aberta #48 INC-0027"
+    "comentada #48 INC-0027",
+    "aberta #49 INC-0028"
   ]
 }
