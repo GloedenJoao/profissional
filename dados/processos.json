@@ -1,5 +1,5 @@
 {
-  "data_ref": "2026-12-18",
+  "data_ref": "2026-12-21",
   "issues": {
     "INC-0027": {
       "numero": 48,
@@ -9,6 +9,16 @@
     "INC-0028": {
       "numero": 49,
       "url": "https://github.com/GloedenJoao/profissional/issues/49",
+      "estado": "open"
+    },
+    "DEFAS-focus_selic": {
+      "numero": 50,
+      "url": "https://github.com/GloedenJoao/profissional/issues/50",
+      "estado": "open"
+    },
+    "ESCALA-INC-0027": {
+      "numero": 51,
+      "url": "https://github.com/GloedenJoao/profissional/issues/51",
       "estado": "open"
     }
   },
@@ -29,19 +39,45 @@
       "titulo": "INC-0028 · Yahoo Finance: o conector falhou de verdade nesta extração",
       "url": "https://github.com/GloedenJoao/profissional/issues/49",
       "rotulos": [
+        "simulacao",
         "area:extracao",
-        "sev:alta",
-        "simulacao"
+        "sev:alta"
       ],
       "criada_em": "2026-12-21T20:11:17Z"
+    },
+    {
+      "numero": 50,
+      "titulo": "Painel: Focus Selic fim do ano (%) defasado",
+      "url": "https://github.com/GloedenJoao/profissional/issues/50",
+      "rotulos": [
+        "area:dashboards",
+        "sev:media",
+        "simulacao"
+      ],
+      "criada_em": "2026-12-22T17:56:54Z"
+    },
+    {
+      "numero": 51,
+      "titulo": "Extração pede reforço para INC-0027 (BCB · Focus (Olinda))",
+      "url": "https://github.com/GloedenJoao/profissional/issues/51",
+      "rotulos": [
+        "area:executivos",
+        "sev:media",
+        "simulacao"
+      ],
+      "criada_em": "2026-12-22T17:56:55Z"
     }
   ],
   "detalhes": {
-    "INC-0027": "dia 1, ação `corrigir_conector`",
-    "INC-0028": "dia 0, ação `corrigir_conector`"
+    "INC-0027": "dia 2, ação `escalar`",
+    "INC-0028": "dia 1, ação `corrigir_conector`",
+    "ESCALA-INC-0027": null,
+    "DEFAS-focus_selic": "3 dias úteis de defasagem; estratégia `usar_ontem`"
   },
   "log": [
     "comentada #48 INC-0027",
-    "aberta #49 INC-0028"
+    "comentada #49 INC-0028",
+    "aberta #50 DEFAS-focus_selic",
+    "aberta #51 ESCALA-INC-0027"
   ]
 }
