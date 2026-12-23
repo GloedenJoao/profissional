@@ -1,6 +1,16 @@
 {
-  "data_ref": "2026-12-21",
+  "data_ref": "2026-12-22",
   "issues": {
+    "DEFAS-bova11": {
+      "numero": 20,
+      "url": "https://github.com/GloedenJoao/profissional/issues/20",
+      "estado": "open"
+    },
+    "DEFAS-ibov": {
+      "numero": 21,
+      "url": "https://github.com/GloedenJoao/profissional/issues/21",
+      "estado": "open"
+    },
     "INC-0027": {
       "numero": 48,
       "url": "https://github.com/GloedenJoao/profissional/issues/48",
@@ -23,6 +33,28 @@
     }
   },
   "abertas": [
+    {
+      "numero": 20,
+      "titulo": "Painel: BOVA11 (R$) defasado",
+      "url": "https://github.com/GloedenJoao/profissional/issues/20",
+      "rotulos": [
+        "simulacao",
+        "area:dashboards",
+        "sev:media"
+      ],
+      "criada_em": "2026-10-08T17:51:36Z"
+    },
+    {
+      "numero": 21,
+      "titulo": "Painel: Ibovespa (pts) defasado",
+      "url": "https://github.com/GloedenJoao/profissional/issues/21",
+      "rotulos": [
+        "simulacao",
+        "area:dashboards",
+        "sev:media"
+      ],
+      "criada_em": "2026-10-08T17:51:36Z"
+    },
     {
       "numero": 48,
       "titulo": "INC-0027 · BCB · Focus (Olinda): o conector falhou de verdade nesta extração",
@@ -50,9 +82,9 @@
       "titulo": "Painel: Focus Selic fim do ano (%) defasado",
       "url": "https://github.com/GloedenJoao/profissional/issues/50",
       "rotulos": [
+        "simulacao",
         "area:dashboards",
-        "sev:media",
-        "simulacao"
+        "sev:media"
       ],
       "criada_em": "2026-12-22T17:56:54Z"
     },
@@ -61,23 +93,26 @@
       "titulo": "Extração pede reforço para INC-0027 (BCB · Focus (Olinda))",
       "url": "https://github.com/GloedenJoao/profissional/issues/51",
       "rotulos": [
+        "simulacao",
         "area:executivos",
-        "sev:media",
-        "simulacao"
+        "sev:media"
       ],
       "criada_em": "2026-12-22T17:56:55Z"
     }
   ],
   "detalhes": {
-    "INC-0027": "dia 2, ação `escalar`",
-    "INC-0028": "dia 1, ação `corrigir_conector`",
+    "INC-0027": "dia 3, ação `corrigir_conector`",
+    "INC-0028": "dia 2, ação `corrigir_conector`",
     "ESCALA-INC-0027": null,
-    "DEFAS-focus_selic": "3 dias úteis de defasagem; estratégia `usar_ontem`"
+    "DEFAS-focus_selic": "4 dias úteis de defasagem; estratégia `usar_ontem`",
+    "DEFAS-ibov": "3 dias úteis de defasagem; estratégia `usar_ontem`",
+    "DEFAS-bova11": "3 dias úteis de defasagem; estratégia `suspender`"
   },
   "log": [
     "comentada #48 INC-0027",
     "comentada #49 INC-0028",
-    "aberta #50 DEFAS-focus_selic",
-    "aberta #51 ESCALA-INC-0027"
+    "reaberta #20 DEFAS-bova11",
+    "comentada #50 DEFAS-focus_selic",
+    "reaberta #21 DEFAS-ibov"
   ]
 }

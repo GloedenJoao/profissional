@@ -1,18 +1,18 @@
 {
-  "executado_em": "2026-12-22T17:56:08+00:00",
+  "executado_em": "2026-12-23T17:51:38+00:00",
   "janela": [
-    "2026-12-06",
-    "2026-12-21"
+    "2026-12-09",
+    "2026-12-22"
   ],
   "fontes": {
     "bcb_sgs": {
       "status": "ok",
       "erro": null,
-      "linhas_novas": 5,
+      "linhas_novas": 3,
       "ultima_data": {
-        "cdi": "2026-12-21",
-        "selic": "2026-12-21",
-        "dolar": "2026-12-21",
+        "cdi": "2026-12-22",
+        "selic": "2026-12-22",
+        "dolar": "2026-12-22",
         "ipca": "2026-11-01"
       }
     },
@@ -21,7 +21,7 @@
       "erro": null,
       "linhas_novas": 1,
       "ultima_data": {
-        "dolar_ptax": "2026-12-21"
+        "dolar_ptax": "2026-12-22"
       }
     },
     "bcb_focus": {
@@ -38,16 +38,16 @@
       "erro": null,
       "linhas_novas": 11,
       "ultima_data": {
-        "tesouro": "2026-12-21"
+        "tesouro": "2026-12-22"
       }
     },
     "yahoo": {
       "status": "ok",
       "erro": null,
-      "linhas_novas": 1,
+      "linhas_novas": 2,
       "ultima_data": {
         "ibov": "2026-12-21",
-        "bova11": "2026-12-17"
+        "bova11": "2026-12-22"
       }
     },
     "b3": {
@@ -55,7 +55,7 @@
       "erro": null,
       "linhas_novas": 1,
       "ultima_data": {
-        "bova11_b3": "2026-12-21"
+        "bova11_b3": "2026-12-22"
       }
     }
   }
