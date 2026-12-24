@@ -1,0 +1,219 @@
+{
+  "data": "2026-12-23",
+  "decisao": {
+    "existe": true,
+    "autor": "times",
+    "intervencao": false
+  },
+  "decisoes": {
+    "extracao": {
+      "INC-0028": "corrigir_conector",
+      "INC-0027": "corrigir_conector"
+    },
+    "dashboards": {
+      "focus_ipca": "usar_ontem",
+      "focus_selic": "usar_ontem",
+      "ibov": "usar_ontem"
+    },
+    "executivos": {}
+  },
+  "ata": [
+    {
+      "hora": "08:00",
+      "area": "extracao",
+      "quem": "Bia",
+      "papel": "líder de Extração",
+      "texto": "Bom dia. Temos 2 incidente(s) aberto(s) e 4 pessoa(s) na equipe. Vamos priorizar.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:02",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0028 · Yahoo Finance (aberto há 2 dias): seguimos com `corrigir_conector`.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:04",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0027 · BCB · Focus (Olinda) (aberto há 3 dias): seguimos com `corrigir_conector`.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:40",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0028 resolvido: Yahoo Finance voltou após 3 dia(s) (corrigir_conector)",
+      "tipo": "evento"
+    },
+    {
+      "hora": "08:42",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0029: Yahoo Finance — a fonte saiu do ar",
+      "tipo": "alerta"
+    },
+    {
+      "hora": "09:00",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Faltam dados novos para: Focus IPCA do ano (%), Focus Selic fim do ano (%), Ibovespa (pts). Credibilidade em 79%.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "09:02",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Focus IPCA do ano (%) (3 dia(s) atrasado): `usar_ontem` — número que muda devagar; repetir o último é seguro.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "09:04",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Focus Selic fim do ano (%) (5 dia(s) atrasado): `usar_ontem` — número que muda devagar; repetir o último é seguro.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "09:06",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Ibovespa (pts) (4 dia(s) atrasado): `usar_ontem` — repito o último valor com aviso de defasagem.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "10:00",
+      "area": "executivos",
+      "quem": "Helena",
+      "papel": "CEO",
+      "texto": "Bom dia. Fundo -0,13% contra o CDI em 21 dias, caixa da gestora R$ 2.079.153, credibilidade dos painéis 80%.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:02",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "No painel de hoje: Dólar PTAX 5,66 (-0,12%); BOVA11 164,69 [confiança 90%]; Tesouro Prefixado 13,47 (-0,59%); Tesouro IPCA+ 7,37 (-0,81%).",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:04",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Comitê de investimentos (pauta: Extração pediu reforço).",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:06",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Tesouro IPCA+ pagando 7,37% acima da inflação.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:08",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Selic em 13,75% e Focus para o fim do ano em 13,75%: Selic estável no horizonte.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:10",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Bolsa (BOVA11) -1,6% em 20 pregões.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:12",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Carteira coerente com os números. Mantemos o alvo.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "10:14",
+      "area": "executivos",
+      "quem": "Helena",
+      "papel": "CEO",
+      "texto": "Contratamos para a Extração em 21/12: esperamos a equipe nova render antes de contratar de novo.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "18:00",
+      "area": "fundo",
+      "quem": "Administrador",
+      "papel": "fechamento do fundo",
+      "texto": "Fechamento: cota 1,051845 (+0,30% no dia), PL R$ 327,1 mi, fluxo de cotistas R$ -40 mil. Caixa da gestora R$ 2,08 mi.",
+      "tipo": "fechamento"
+    }
+  ],
+  "eventos": [
+    {
+      "area": "extracao",
+      "tipo": "resolvido",
+      "texto": "INC-0028 resolvido: Yahoo Finance voltou após 3 dia(s) (corrigir_conector)",
+      "chave": "INC-0028"
+    },
+    {
+      "area": "extracao",
+      "tipo": "aberto",
+      "texto": "INC-0029: Yahoo Finance — a fonte saiu do ar",
+      "chave": "INC-0029"
+    }
+  ],
+  "incidentes_do_dia": [
+    {
+      "id": "INC-0027",
+      "fonte": "bcb_focus",
+      "tipo": "falha_real"
+    },
+    {
+      "id": "INC-0029",
+      "fonte": "yahoo",
+      "tipo": "fora_do_ar"
+    }
+  ],
+  "alertas_abertos": [
+    "DEFAS-focus_ipca",
+    "INC-0029"
+  ],
+  "alertas_fechados": [
+    "DEFAS-bova11",
+    "INC-0028"
+  ],
+  "resumo": {
+    "cota": 1.05184527,
+    "pl": 327086204.91,
+    "bench": 1.04534676,
+    "retorno_dia": 0.003007,
+    "fluxo": -39830.51,
+    "pesos": {
+      "caixa": 0.3497,
+      "prefixado": 0.1501,
+      "inflacao": 0.2515,
+      "dolar": 0.0994,
+      "bolsa": 0.1493
+    },
+    "divida_tecnica": 20.05,
+    "incidentes_abertos": 2,
+    "credibilidade": 0.796,
+    "confianca_media": 0.77,
+    "caixa_gestora": 2078934.33
+  }
+}
