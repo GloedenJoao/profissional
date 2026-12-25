@@ -82,9 +82,9 @@
       "titulo": "Painel: Focus IPCA do ano (%) defasado",
       "url": "https://github.com/GloedenJoao/profissional/issues/52",
       "rotulos": [
+        "simulacao",
         "area:dashboards",
-        "sev:media",
-        "simulacao"
+        "sev:media"
       ],
       "criada_em": "2026-12-24T17:39:49Z"
     },
@@ -93,33 +93,11 @@
       "titulo": "INC-0029 · Yahoo Finance: a fonte saiu do ar",
       "url": "https://github.com/GloedenJoao/profissional/issues/53",
       "rotulos": [
-        "area:extracao",
-        "sev:media",
-        "simulacao"
-      ],
-      "criada_em": "2026-12-24T17:39:51Z"
-    },
-    {
-      "numero": 49,
-      "titulo": "INC-0028 · Yahoo Finance: o conector falhou de verdade nesta extração",
-      "url": "https://github.com/GloedenJoao/profissional/issues/49",
-      "rotulos": [
         "simulacao",
         "area:extracao",
-        "sev:alta"
-      ],
-      "criada_em": "2026-12-21T20:11:17Z"
-    },
-    {
-      "numero": 20,
-      "titulo": "Painel: BOVA11 (R$) defasado",
-      "url": "https://github.com/GloedenJoao/profissional/issues/20",
-      "rotulos": [
-        "simulacao",
-        "area:dashboards",
         "sev:media"
       ],
-      "criada_em": "2026-10-08T17:51:36Z"
+      "criada_em": "2026-12-24T17:39:51Z"
     }
   ],
   "detalhes": {
@@ -130,13 +108,5 @@
     "DEFAS-focus_ipca": "3 dias úteis de defasagem; estratégia `usar_ontem`",
     "INC-0029": "dia 0, ação `fonte_alternativa`"
   },
-  "log": [
-    "comentada #48 INC-0027",
-    "aberta #52 DEFAS-focus_ipca",
-    "comentada #50 DEFAS-focus_selic",
-    "comentada #21 DEFAS-ibov",
-    "aberta #53 INC-0029",
-    "fechada #20 DEFAS-bova11",
-    "fechada #49 INC-0028"
-  ]
+  "log": []
 }
