@@ -1,5 +1,5 @@
 {
-  "executado_em": "2026-12-25T17:38:15+00:00",
+  "executado_em": "2026-12-28T21:26:57+00:00",
   "janela": [
     "2026-12-11",
     "2026-12-23"
@@ -27,9 +27,9 @@
     "bcb_focus": {
       "status": "ok",
       "erro": null,
-      "linhas_novas": 0,
+      "linhas_novas": 3,
       "ultima_data": {
-        "focus_ipca": "2026-12-18",
+        "focus_ipca": "2026-12-23",
         "focus_selic": "2026-12-09"
       }
     },
@@ -44,7 +44,7 @@
     "yahoo": {
       "status": "ok",
       "erro": null,
-      "linhas_novas": 0,
+      "linhas_novas": 1,
       "ultima_data": {
         "ibov": "2026-12-23",
         "bova11": "2026-12-23"
