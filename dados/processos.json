@@ -1,5 +1,5 @@
 {
-  "data_ref": "2026-12-23",
+  "data_ref": "2026-12-28",
   "issues": {
     "DEFAS-ibov": {
       "numero": 21,
@@ -101,12 +101,18 @@
     }
   ],
   "detalhes": {
-    "INC-0027": "dia 4, ação `corrigir_conector`",
+    "INC-0027": "dia 5, ação `corrigir_conector`",
     "ESCALA-INC-0027": null,
-    "DEFAS-focus_selic": "5 dias úteis de defasagem; estratégia `usar_ontem`",
-    "DEFAS-ibov": "4 dias úteis de defasagem; estratégia `usar_ontem`",
-    "DEFAS-focus_ipca": "3 dias úteis de defasagem; estratégia `usar_ontem`",
-    "INC-0029": "dia 0, ação `fonte_alternativa`"
+    "DEFAS-focus_selic": "6 dias úteis de defasagem; estratégia `usar_ontem`",
+    "DEFAS-ibov": "5 dias úteis de defasagem; estratégia `usar_ontem`",
+    "DEFAS-focus_ipca": "4 dias úteis de defasagem; estratégia `usar_ontem`",
+    "INC-0029": "dia 1, ação `fonte_alternativa`"
   },
-  "log": []
+  "log": [
+    "comentada #48 INC-0027",
+    "comentada #52 DEFAS-focus_ipca",
+    "comentada #50 DEFAS-focus_selic",
+    "comentada #21 DEFAS-ibov",
+    "comentada #53 INC-0029"
+  ]
 }
