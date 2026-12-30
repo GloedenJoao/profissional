@@ -1,0 +1,208 @@
+{
+  "data": "2026-12-29",
+  "decisao": {
+    "existe": true,
+    "autor": "times",
+    "intervencao": false
+  },
+  "decisoes": {
+    "extracao": {
+      "INC-0027": "corrigir_conector",
+      "INC-0029": "fonte_alternativa"
+    },
+    "dashboards": {
+      "focus_ipca": "usar_ontem",
+      "focus_selic": "usar_ontem",
+      "ibov": "usar_ontem"
+    },
+    "executivos": {
+      "alocacao": {
+        "caixa": 0.35,
+        "prefixado": 0.15,
+        "inflacao": 0.25,
+        "dolar": 0.05,
+        "bolsa": 0.2
+      },
+      "justificativa": "Decidido: Dólar -5 p.p. (dólar -3,6% em 20 pregões). Caixa fica em 35%."
+    }
+  },
+  "ata": [
+    {
+      "hora": "08:00",
+      "area": "extracao",
+      "quem": "Bia",
+      "papel": "líder de Extração",
+      "texto": "Bom dia. Temos 2 incidente(s) aberto(s) e 4 pessoa(s) na equipe. Vamos priorizar.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:02",
+      "area": "extracao",
+      "quem": "Téo",
+      "papel": "engenheiro de plantão",
+      "texto": "INC-0027 · BCB · Focus (Olinda) (aberto há 5 dias): seguimos com `corrigir_conector`.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "08:04",
+      "area": "extracao",
+      "quem": "Bia",
+      "papel": "líder de Extração",
+      "texto": "INC-0029 · Yahoo Finance (aberto ontem): seguimos com `fonte_alternativa`.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "09:00",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Faltam dados novos para: Focus IPCA do ano (%), Focus Selic fim do ano (%), Ibovespa (pts). Credibilidade em 79%.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "09:02",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Focus IPCA do ano (%) (5 dia(s) atrasado): `usar_ontem` — número que muda devagar; repetir o último é seguro.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "09:04",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Focus Selic fim do ano (%) (7 dia(s) atrasado): `usar_ontem` — número que muda devagar; repetir o último é seguro.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "09:06",
+      "area": "dashboards",
+      "quem": "Caio",
+      "papel": "líder de Dashboards",
+      "texto": "Ibovespa (pts) (6 dia(s) atrasado): `usar_ontem` — repito o último valor com aviso de defasagem.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "10:00",
+      "area": "executivos",
+      "quem": "Helena",
+      "papel": "CEO",
+      "texto": "Bom dia. Fundo -0,63% contra o CDI em 21 dias, caixa da gestora R$ 2.078.724, credibilidade dos painéis 79%.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:02",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "No painel de hoje: Dólar PTAX 5,68 (+0,19%); BOVA11 165,86 (+0,78%) [confiança 90%]; Tesouro Prefixado 13,49 (+0,45%); Tesouro IPCA+ 7,44 (+0,81%).",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:04",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Comitê de investimentos (pauta: Extração pediu reforço).",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:06",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Tesouro IPCA+ pagando 7,44% acima da inflação.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:08",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Selic em 13,75% e Focus para o fim do ano em 13,75%: Selic estável no horizonte.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:10",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Bolsa (BOVA11) +1,4% em 20 pregões.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "10:12",
+      "area": "executivos",
+      "quem": "Rafael",
+      "papel": "CIO",
+      "texto": "Decidido: Dólar -5 p.p. (dólar -3,6% em 20 pregões). Caixa fica em 35%.",
+      "tipo": "decisao"
+    },
+    {
+      "hora": "10:14",
+      "area": "executivos",
+      "quem": "Helena",
+      "papel": "CEO",
+      "texto": "Contratamos para a Extração em 21/12: esperamos a equipe nova render antes de contratar de novo.",
+      "tipo": "fala"
+    },
+    {
+      "hora": "17:30",
+      "area": "fundo",
+      "quem": "Administrador",
+      "papel": "fechamento do fundo",
+      "texto": "Rebalanceamento: giro R$ 17,0 mi, custo R$ 8.489",
+      "tipo": "evento"
+    },
+    {
+      "hora": "18:00",
+      "area": "fundo",
+      "quem": "Administrador",
+      "papel": "fechamento do fundo",
+      "texto": "Fechamento: cota 1,053323 (+0,07% no dia), PL R$ 327,6 mi, fluxo de cotistas R$ -341 mil. Caixa da gestora R$ 2,08 mi.",
+      "tipo": "fechamento"
+    }
+  ],
+  "eventos": [
+    {
+      "area": "fundo",
+      "tipo": "info",
+      "texto": "Rebalanceamento: giro R$ 17,0 mi, custo R$ 8.489",
+      "chave": null
+    }
+  ],
+  "incidentes_do_dia": [
+    {
+      "id": "INC-0027",
+      "fonte": "bcb_focus",
+      "tipo": "falha_real"
+    },
+    {
+      "id": "INC-0029",
+      "fonte": "yahoo",
+      "tipo": "fora_do_ar"
+    }
+  ],
+  "alertas_abertos": [],
+  "alertas_fechados": [],
+  "resumo": {
+    "cota": 1.05332269,
+    "pl": 327550712.22,
+    "bench": 1.04640885,
+    "retorno_dia": 0.000718,
+    "fluxo": -341280.84,
+    "pesos": {
+      "caixa": 0.35,
+      "prefixado": 0.15,
+      "inflacao": 0.25,
+      "dolar": 0.05,
+      "bolsa": 0.2
+    },
+    "divida_tecnica": 21.35,
+    "incidentes_abertos": 2,
+    "credibilidade": 0.788,
+    "confianca_media": 0.75,
+    "caixa_gestora": 2078536.14
+  }
+}
