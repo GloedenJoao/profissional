@@ -108,11 +108,5 @@
     "DEFAS-focus_ipca": "6 dias úteis de defasagem; estratégia `usar_ontem`",
     "INC-0029": "dia 3, ação `fonte_alternativa`"
   },
-  "log": [
-    "comentada #48 INC-0027",
-    "comentada #53 INC-0029",
-    "comentada #52 DEFAS-focus_ipca",
-    "comentada #50 DEFAS-focus_selic",
-    "comentada #21 DEFAS-ibov"
-  ]
+  "log": []
 }
